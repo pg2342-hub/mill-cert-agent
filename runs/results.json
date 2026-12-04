@@ -2896,6 +2896,114 @@
    "why": "Manganese 0.40% under the 0.50% minimum for thin plate, and Mn to C ratio 1.9 under 2 to 1."
   }
  ],
+ "real": {
+  "docs": [
+   {
+    "id": "R1",
+    "runs": {},
+    "source": "Michigan DOT Metals Lab Guidance Document, appendix page 12 (Nucor Steel Nebraska mill certification, faxed)",
+    "trap": "Lot number NF1310117211 sits next to the heat number NF13101172; a reviewer's note covers part of the heat field.",
+    "truth": {
+     "chemistry": {
+      "C": 0.42,
+      "Cb": 0.001,
+      "Cr": 0.05,
+      "Cu": 0.08,
+      "Mn": 0.89,
+      "Mo": 0.01,
+      "Ni": 0.04,
+      "P": 0.005,
+      "S": 0.015,
+      "Si": 0.24,
+      "V": 0.003
+     },
+     "grade_code": "OTHER",
+     "heat_number": "NF13101172",
+     "is_mtr": true,
+     "melted_us": true
+    }
+   },
+   {
+    "id": "R2",
+    "runs": {},
+    "source": "Michigan DOT Metals Lab Guidance Document, appendix page 15 (Gerdau certified material test report, page 1 of 2)",
+    "trap": "Niobium printed as Nb; melt country is on page 2, not this page.",
+    "truth": {
+     "chemistry": {
+      "C": 0.46,
+      "Cb": 0.001,
+      "Cr": 0.15,
+      "Cu": 0.17,
+      "Mn": 0.76,
+      "Mo": 0.03,
+      "Ni": 0.08,
+      "P": 0.016,
+      "S": 0.03,
+      "Si": 0.25,
+      "V": 0.06
+     },
+     "grade_code": "OTHER",
+     "heat_number": "M52134",
+     "is_mtr": true,
+     "melted_us": null
+    }
+   },
+   {
+    "id": "R3",
+    "runs": {},
+    "source": "Michigan DOT Metals Lab Guidance Document, appendix page 19 (steel service center certified test report, dot-matrix)",
+    "trap": "Six coil tags repeat one heat; one tag's chemistry is overprinted and unreadable.",
+    "truth": {
+     "chemistry": {
+      "C": 0.24,
+      "Cr": 0.245,
+      "Cu": 0.007,
+      "Mn": 1.31,
+      "Mo": 0.002,
+      "Ni": 0.006,
+      "P": 0.009,
+      "S": 0.001,
+      "Si": 0.26,
+      "V": 0.001
+     },
+     "grade_code": "OTHER",
+     "heat_number": "362948",
+     "is_mtr": true,
+     "melted_us": true
+    }
+   },
+   {
+    "id": "R4",
+    "runs": {},
+    "source": "Michigan DOT Metals Lab Guidance Document, appendix page 21 (steel mill letter confirming where heat 362948 was melted, with its heat chemistry)",
+    "trap": "A letter, not a test report, with a chemistry table whose last digit wraps onto a second line. Same heat as R3.",
+    "truth": {
+     "chemistry": {
+      "C": 0.2409,
+      "Cr": 0.2451,
+      "Cu": 0.0076,
+      "Mn": 1.31,
+      "Mo": 0.002,
+      "Ni": 0.0063,
+      "P": 0.009,
+      "S": 0.0015,
+      "Si": 0.2069,
+      "V": 0.0012
+     },
+     "grade_code": "OTHER",
+     "heat_number": "362948",
+     "is_mtr": null,
+     "melted_us": true
+    }
+   }
+  ],
+  "same_heat_check": {
+   "by_run": {},
+   "from_hand_transcription": [
+    "Si 0.26% on one document, 0.2069% on the other"
+   ]
+  }
+ },
  "runs": [
   "run1"
  ],

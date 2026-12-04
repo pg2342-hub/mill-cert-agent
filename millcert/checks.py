@@ -169,3 +169,16 @@ def fmt_strength(s: dict) -> str:
     if u == "psi":
         return f"{v:,.0f} psi"
     return f"{v:g} ksi"
+
+
+def compare_heat_reports(a: dict, b: dict, tol_abs: float = 0.02) -> list[str]:
+    """Two documents for the same heat (a re-typed cert and the mill's own numbers): list the elements that
+    disagree by more than tol_abs weight percent. Rounding differences pass."""
+    out = []
+    for e in sorted(set(a) & set(b)):
+        x, y = a.get(e), b.get(e)
+        if x is None or y is None:
+            continue
+        if abs(x - y) > tol_abs + 1e-9:
+            out.append(f"{e} {x:g}% on one document, {y:g}% on the other")
+    return out

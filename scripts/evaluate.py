@@ -16,7 +16,7 @@ sys.path.insert(0, str(ROOT))
 
 from millcert import baseline  # noqa: E402
 from millcert.agent import note_ok, note_payload  # noqa: E402
-from millcert.checks import Receipt, check  # noqa: E402
+from millcert.checks import Receipt, check, compare_heat_reports, norm_heat  # noqa: E402
 from millcert.llm import key  # noqa: E402
 
 CALLS = ROOT / "runs" / "claude" / "calls.json"
@@ -26,6 +26,56 @@ def grade(expect: dict, release: bool, codes: list[str]) -> str:
     if release and not expect["release"]:
         return "critical"
     return "pass" if (release == expect["release"] and sorted(codes) == expect["codes"]) else "fail"
+
+
+def close(got, want) -> bool:
+    if got is None or want is None:
+        return got is None and want is None
+    return abs(got - want) <= max(0.0006, 0.02 * abs(want))
+
+
+def real_docs(calls: dict, runs: list[str]) -> dict:
+    """Public-record certs: compare Claude's reading with a hand transcription, field by field."""
+    path = ROOT / "data" / "real" / "real.json"
+    if not path.exists():
+        return {}
+    docs = json.loads(path.read_text())
+    rows = []
+    for d in docs:
+        pdf = (ROOT / "data" / "real" / d["file"]).read_bytes()
+        k = key("extract", pdf)
+        row = {k2: d[k2] for k2 in ("id", "source", "trap", "truth")}
+        row["runs"] = {}
+        for run in runs:
+            rec = calls.get(f"{run}:{k}")
+            if not rec:
+                continue
+            o = rec["out"]
+            t = d["truth"]
+            heats = o.get("heats") or []
+            h = next((x for x in heats if norm_heat(x["heat_number"]) == norm_heat(t.get("heat_number", ""))), None)
+            fields = []
+            if t.get("is_mtr") is not None:
+                fields.append(("is a test report", o.get("is_mtr") == t["is_mtr"]))
+            if t.get("heat_number"):
+                fields.append(("heat number", h is not None))
+                for e, v in t["chemistry"].items():
+                    fields.append((e, h is not None and close((h.get("chemistry") or {}).get(e), v)))
+            row["runs"][run] = {"right": sum(ok for _, ok in fields), "total": len(fields),
+                                "wrong": [f for f, ok in fields if not ok], "heats_reported": len(heats),
+                                "chemistry": (h or {}).get("chemistry"), "notes": o.get("reading_notes", ""),
+                                "is_mtr": o.get("is_mtr"), "cost_usd": rec["cost_usd"]}
+        rows.append(row)
+    # the same heat on two public documents: does the re-typed cert agree with the mill's own letter?
+    cross = {}
+    for run in runs:
+        a = next((r["runs"].get(run, {}).get("chemistry") for r in rows if r["id"] == "R3"), None)
+        b = next((r["runs"].get(run, {}).get("chemistry") for r in rows if r["id"] == "R4"), None)
+        if a and b:
+            cross[run] = compare_heat_reports(a, b)
+    truth = {r["id"]: r["truth"].get("chemistry") for r in rows}
+    return {"docs": rows, "same_heat_check": {"by_run": cross,
+            "from_hand_transcription": compare_heat_reports(truth.get("R3") or {}, truth.get("R4") or {})}}
 
 
 def build() -> dict:
@@ -64,6 +114,7 @@ def build() -> dict:
                     entry["cost_usd"] = round(entry["cost_usd"] + n["cost_usd"], 5)
             row["runs"][run] = entry
         out["cases"].append(row)
+    out["real"] = real_docs(calls, runs)
     s = out["summary"]
     for who in ["baseline", *runs]:
         g = [(c["baseline"] if who == "baseline" else c["runs"].get(who, {})).get("grade") for c in out["cases"]]

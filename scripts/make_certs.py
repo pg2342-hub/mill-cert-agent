@@ -181,7 +181,7 @@ def to_scan(pdf: bytes, seed: int) -> bytes:
 
     rnd = random.Random(seed)
     page = fitz.open(stream=pdf, filetype="pdf")[0]
-    pix = page.get_pixmap(dpi=120, colorspace=fitz.csGRAY)
+    pix = page.get_pixmap(dpi=150, colorspace=fitz.csGRAY)
     img = Image.frombytes("L", (pix.width, pix.height), pix.samples)
     img = img.rotate(rnd.uniform(-1.6, 1.6), expand=True, fillcolor=245).filter(ImageFilter.GaussianBlur(0.6))
     px = img.load()
@@ -191,7 +191,7 @@ def to_scan(pdf: bytes, seed: int) -> bytes:
     png = io.BytesIO()
     img.save(png, "PNG")
     doc = fitz.open()
-    pg = doc.new_page(width=img.width * 72 / 120, height=img.height * 72 / 120)
+    pg = doc.new_page(width=img.width * 72 / 150, height=img.height * 72 / 150)
     pg.insert_image(pg.rect, stream=png.getvalue())
     doc.set_metadata({})
     return doc.tobytes(garbage=4, deflate=True, no_new_id=True)

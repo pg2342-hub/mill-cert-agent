@@ -1,0 +1,100 @@
+[
+ {
+  "id": "R1",
+  "file": "pages/mdot-p012.pdf",
+  "source": "Michigan DOT Metals Lab Guidance Document, appendix page 12 (Nucor Steel Nebraska mill certification, faxed)",
+  "truth": {
+   "is_mtr": true,
+   "heat_number": "NF13101172",
+   "chemistry": {
+    "C": 0.42,
+    "Mn": 0.89,
+    "P": 0.005,
+    "S": 0.015,
+    "Si": 0.24,
+    "Cu": 0.08,
+    "Ni": 0.04,
+    "Cr": 0.05,
+    "Mo": 0.01,
+    "V": 0.003,
+    "Cb": 0.001
+   },
+   "grade_code": "OTHER",
+   "melted_us": true
+  },
+  "trap": "Lot number NF1310117211 sits next to the heat number NF13101172; a reviewer's note covers part of the heat field."
+ },
+ {
+  "id": "R2",
+  "file": "pages/mdot-p015.pdf",
+  "source": "Michigan DOT Metals Lab Guidance Document, appendix page 15 (Gerdau certified material test report, page 1 of 2)",
+  "truth": {
+   "is_mtr": true,
+   "heat_number": "M52134",
+   "chemistry": {
+    "C": 0.46,
+    "Mn": 0.76,
+    "P": 0.016,
+    "S": 0.03,
+    "Si": 0.25,
+    "Cu": 0.17,
+    "Ni": 0.08,
+    "Cr": 0.15,
+    "Mo": 0.03,
+    "V": 0.06,
+    "Cb": 0.001
+   },
+   "grade_code": "OTHER",
+   "melted_us": null
+  },
+  "trap": "Niobium printed as Nb; melt country is on page 2, not this page."
+ },
+ {
+  "id": "R3",
+  "file": "pages/mdot-p019.pdf",
+  "source": "Michigan DOT Metals Lab Guidance Document, appendix page 19 (steel service center certified test report, dot-matrix)",
+  "truth": {
+   "is_mtr": true,
+   "heat_number": "362948",
+   "chemistry": {
+    "C": 0.24,
+    "Mn": 1.31,
+    "P": 0.009,
+    "S": 0.001,
+    "Si": 0.26,
+    "Cu": 0.007,
+    "Ni": 0.006,
+    "Cr": 0.245,
+    "Mo": 0.002,
+    "V": 0.001
+   },
+   "grade_code": "OTHER",
+   "melted_us": true
+  },
+  "trap": "Six coil tags repeat one heat; one tag's chemistry is overprinted and unreadable."
+ },
+ {
+  "id": "R4",
+  "file": "pages/mdot-p021.pdf",
+  "source": "Michigan DOT Metals Lab Guidance Document, appendix page 21 (steel mill letter confirming where heat 362948 was melted, with its heat chemistry)",
+  "truth": {
+   "is_mtr": null,
+   "heat_number": "362948",
+   "chemistry": {
+    "C": 0.2409,
+    "Mn": 1.31,
+    "P": 0.009,
+    "S": 0.0015,
+    "Si": 0.2069,
+    "Cu": 0.0076,
+    "Ni": 0.0063,
+    "Cr": 0.2451,
+    "Mo": 0.002,
+    "V": 0.0012
+   },
+   "grade_code": "OTHER",
+   "melted_us": true
+  },
+  "trap": "A letter, not a test report, with a chemistry table whose last digit wraps onto a second line. Same heat as R3."
+ }
+]
