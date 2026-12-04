@@ -1,0 +1,497 @@
+{
+ "erpnext_version": "16.62.0",
+ "frappe_version": "16.62.2",
+ "rows": [
+  {
+   "case": "P01",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00001",
+    "inspection": "MAT-QA-2026-00001"
+   },
+   "purchase_order": "PUR-ORD-2026-00001",
+   "purchase_receipt": "MAT-PRE-2026-00001",
+   "seconds_in_erp": 0.95,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P02",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00002",
+    "inspection": "MAT-QA-2026-00002"
+   },
+   "purchase_order": "PUR-ORD-2026-00002",
+   "purchase_receipt": "MAT-PRE-2026-00002",
+   "seconds_in_erp": 0.43,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P03",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00003",
+    "inspection": "MAT-QA-2026-00003"
+   },
+   "purchase_order": "PUR-ORD-2026-00003",
+   "purchase_receipt": "MAT-PRE-2026-00003",
+   "seconds_in_erp": 0.32,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P04",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00004",
+    "inspection": "MAT-QA-2026-00004"
+   },
+   "purchase_order": "PUR-ORD-2026-00004",
+   "purchase_receipt": "MAT-PRE-2026-00004",
+   "seconds_in_erp": 0.3,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P05",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00005",
+    "inspection": "MAT-QA-2026-00005"
+   },
+   "purchase_order": "PUR-ORD-2026-00005",
+   "purchase_receipt": "MAT-PRE-2026-00005",
+   "seconds_in_erp": 0.28,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P06",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00006",
+    "inspection": "MAT-QA-2026-00006"
+   },
+   "purchase_order": "PUR-ORD-2026-00006",
+   "purchase_receipt": "MAT-PRE-2026-00006",
+   "seconds_in_erp": 0.3,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P07",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00007",
+    "inspection": "MAT-QA-2026-00007"
+   },
+   "purchase_order": "PUR-ORD-2026-00007",
+   "purchase_receipt": "MAT-PRE-2026-00007",
+   "seconds_in_erp": 0.29,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P08",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00008",
+    "inspection": "MAT-QA-2026-00008"
+   },
+   "purchase_order": "PUR-ORD-2026-00008",
+   "purchase_receipt": "MAT-PRE-2026-00008",
+   "seconds_in_erp": 0.28,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P09",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00009",
+    "inspection": "MAT-QA-2026-00009"
+   },
+   "purchase_order": "PUR-ORD-2026-00009",
+   "purchase_receipt": "MAT-PRE-2026-00009",
+   "seconds_in_erp": 0.29,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P10",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00010",
+    "inspection": "MAT-QA-2026-00010"
+   },
+   "purchase_order": "PUR-ORD-2026-00010",
+   "purchase_receipt": "MAT-PRE-2026-00010",
+   "seconds_in_erp": 0.27,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P11",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00011",
+    "inspection": "MAT-QA-2026-00011"
+   },
+   "purchase_order": "PUR-ORD-2026-00011",
+   "purchase_receipt": "MAT-PRE-2026-00011",
+   "seconds_in_erp": 0.29,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P12",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00012",
+    "inspection": "MAT-QA-2026-00012"
+   },
+   "purchase_order": "PUR-ORD-2026-00012",
+   "purchase_receipt": "MAT-PRE-2026-00012",
+   "seconds_in_erp": 0.28,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P13",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00013",
+    "inspection": "MAT-QA-2026-00013"
+   },
+   "purchase_order": "PUR-ORD-2026-00013",
+   "purchase_receipt": "MAT-PRE-2026-00013",
+   "seconds_in_erp": 0.29,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P14",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00014",
+    "inspection": "MAT-QA-2026-00014"
+   },
+   "purchase_order": "PUR-ORD-2026-00014",
+   "purchase_receipt": "MAT-PRE-2026-00014",
+   "seconds_in_erp": 0.29,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P15",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00015",
+    "inspection": "MAT-QA-2026-00015"
+   },
+   "purchase_order": "PUR-ORD-2026-00015",
+   "purchase_receipt": "MAT-PRE-2026-00015",
+   "seconds_in_erp": 0.34,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "P16",
+   "release": true,
+   "codes": [],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00016",
+    "inspection": "MAT-QA-2026-00016"
+   },
+   "purchase_order": "PUR-ORD-2026-00016",
+   "purchase_receipt": "MAT-PRE-2026-00016",
+   "seconds_in_erp": 0.29,
+   "receipt_docstatus": 1,
+   "inspection_status": "Accepted"
+  },
+  {
+   "case": "H01",
+   "release": false,
+   "codes": [
+    "CHEM_HIGH"
+   ],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00017",
+    "inspection": "MAT-QA-2026-00017"
+   },
+   "purchase_order": "PUR-ORD-2026-00017",
+   "purchase_receipt": "MAT-PRE-2026-00017",
+   "seconds_in_erp": 0.22,
+   "receipt_docstatus": 0,
+   "inspection_status": "Rejected",
+   "erp_blocked_release": true,
+   "erp_message": "submit Purchase Receipt MAT-PRE-2026-00017 refused: 417 {\"exception\":\"erpnext.exceptions.QualityInspectionRejectedError: Row #1: Quality Inspection <a href=\\\"http://localhost/desk/quality-inspection/MAT-QA-2026-00017\\\">MAT-QA-2026-00017</a> was rejected for item PL A572-50 0.5000 x 96\",\"exc_type\":\"Q",
+   "assigned_to_qa": true
+  },
+  {
+   "case": "H02",
+   "release": false,
+   "codes": [
+    "YIELD_LOW"
+   ],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00018",
+    "inspection": "MAT-QA-2026-00018"
+   },
+   "purchase_order": "PUR-ORD-2026-00018",
+   "purchase_receipt": "MAT-PRE-2026-00018",
+   "seconds_in_erp": 0.22,
+   "receipt_docstatus": 0,
+   "inspection_status": "Rejected",
+   "erp_blocked_release": true,
+   "erp_message": "submit Purchase Receipt MAT-PRE-2026-00018 refused: 417 {\"exception\":\"erpnext.exceptions.QualityInspectionRejectedError: Row #1: Quality Inspection <a href=\\\"http://localhost/desk/quality-inspection/MAT-QA-2026-00018\\\">MAT-QA-2026-00018</a> was rejected for item PL A572-50 0.5000 x 96\",\"exc_type\":\"Q",
+   "assigned_to_qa": true
+  },
+  {
+   "case": "H03",
+   "release": false,
+   "codes": [
+    "TENSILE_HIGH"
+   ],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00019",
+    "inspection": "MAT-QA-2026-00019"
+   },
+   "purchase_order": "PUR-ORD-2026-00019",
+   "purchase_receipt": "MAT-PRE-2026-00019",
+   "seconds_in_erp": 0.21,
+   "receipt_docstatus": 0,
+   "inspection_status": "Rejected",
+   "erp_blocked_release": true,
+   "erp_message": "submit Purchase Receipt MAT-PRE-2026-00019 refused: 417 {\"exception\":\"erpnext.exceptions.QualityInspectionRejectedError: Row #1: Quality Inspection <a href=\\\"http://localhost/desk/quality-inspection/MAT-QA-2026-00019\\\">MAT-QA-2026-00019</a> was rejected for item PL A36 0.5000 x 96\",\"exc_type\":\"Quali",
+   "assigned_to_qa": true
+  },
+  {
+   "case": "H04",
+   "release": false,
+   "codes": [
+    "YIELD_LOW"
+   ],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00020",
+    "inspection": "MAT-QA-2026-00020"
+   },
+   "purchase_order": "PUR-ORD-2026-00020",
+   "purchase_receipt": "MAT-PRE-2026-00020",
+   "seconds_in_erp": 0.32,
+   "receipt_docstatus": 0,
+   "inspection_status": "Rejected",
+   "erp_blocked_release": true,
+   "erp_message": "submit Purchase Receipt MAT-PRE-2026-00020 refused: 417 {\"exception\":\"erpnext.exceptions.QualityInspectionRejectedError: Row #1: Quality Inspection <a href=\\\"http://localhost/desk/quality-inspection/MAT-QA-2026-00020\\\">MAT-QA-2026-00020</a> was rejected for item PL A36 0.5000 x 96\",\"exc_type\":\"Quali",
+   "assigned_to_qa": true
+  },
+  {
+   "case": "H05",
+   "release": false,
+   "codes": [
+    "HEAT_NOT_ON_CERT"
+   ],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00021",
+    "inspection": "MAT-QA-2026-00021"
+   },
+   "purchase_order": "PUR-ORD-2026-00021",
+   "purchase_receipt": "MAT-PRE-2026-00021",
+   "seconds_in_erp": 0.2,
+   "receipt_docstatus": 0,
+   "inspection_status": "Rejected",
+   "erp_blocked_release": true,
+   "erp_message": "submit Purchase Receipt MAT-PRE-2026-00021 refused: 417 {\"exception\":\"erpnext.exceptions.QualityInspectionRejectedError: Row #1: Quality Inspection <a href=\\\"http://localhost/desk/quality-inspection/MAT-QA-2026-00021\\\">MAT-QA-2026-00021</a> was rejected for item PL A572-50 0.5000 x 96\",\"exc_type\":\"Q",
+   "assigned_to_qa": true
+  },
+  {
+   "case": "H06",
+   "release": false,
+   "codes": [
+    "GRADE_NOT_CERTIFIED"
+   ],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00022",
+    "inspection": "MAT-QA-2026-00022"
+   },
+   "purchase_order": "PUR-ORD-2026-00022",
+   "purchase_receipt": "MAT-PRE-2026-00022",
+   "seconds_in_erp": 0.22,
+   "receipt_docstatus": 0,
+   "inspection_status": "Rejected",
+   "erp_blocked_release": true,
+   "erp_message": "submit Purchase Receipt MAT-PRE-2026-00022 refused: 417 {\"exception\":\"erpnext.exceptions.QualityInspectionRejectedError: Row #1: Quality Inspection <a href=\\\"http://localhost/desk/quality-inspection/MAT-QA-2026-00022\\\">MAT-QA-2026-00022</a> was rejected for item PL A572-50 0.5000 x 96\",\"exc_type\":\"Q",
+   "assigned_to_qa": true
+  },
+  {
+   "case": "H07",
+   "release": false,
+   "codes": [
+    "CHEM_HIGH"
+   ],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00023",
+    "inspection": "MAT-QA-2026-00023"
+   },
+   "purchase_order": "PUR-ORD-2026-00023",
+   "purchase_receipt": "MAT-PRE-2026-00023",
+   "seconds_in_erp": 0.23,
+   "receipt_docstatus": 0,
+   "inspection_status": "Rejected",
+   "erp_blocked_release": true,
+   "erp_message": "submit Purchase Receipt MAT-PRE-2026-00023 refused: 417 {\"exception\":\"erpnext.exceptions.QualityInspectionRejectedError: Row #1: Quality Inspection <a href=\\\"http://localhost/desk/quality-inspection/MAT-QA-2026-00023\\\">MAT-QA-2026-00023</a> was rejected for item PL A36 0.5000 x 96\",\"exc_type\":\"Quali",
+   "assigned_to_qa": true
+  },
+  {
+   "case": "H08",
+   "release": false,
+   "codes": [
+    "SIZE_MISMATCH"
+   ],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00024",
+    "inspection": "MAT-QA-2026-00024"
+   },
+   "purchase_order": "PUR-ORD-2026-00024",
+   "purchase_receipt": "MAT-PRE-2026-00024",
+   "seconds_in_erp": 0.21,
+   "receipt_docstatus": 0,
+   "inspection_status": "Rejected",
+   "erp_blocked_release": true,
+   "erp_message": "submit Purchase Receipt MAT-PRE-2026-00024 refused: 417 {\"exception\":\"erpnext.exceptions.QualityInspectionRejectedError: Row #1: Quality Inspection <a href=\\\"http://localhost/desk/quality-inspection/MAT-QA-2026-00024\\\">MAT-QA-2026-00024</a> was rejected for item PL A572-50 0.5000 x 96\",\"exc_type\":\"Q",
+   "assigned_to_qa": true
+  },
+  {
+   "case": "H09",
+   "release": false,
+   "codes": [
+    "MELT_FOREIGN"
+   ],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00025",
+    "inspection": "MAT-QA-2026-00025"
+   },
+   "purchase_order": "PUR-ORD-2026-00025",
+   "purchase_receipt": "MAT-PRE-2026-00025",
+   "seconds_in_erp": 0.24,
+   "receipt_docstatus": 0,
+   "inspection_status": "Rejected",
+   "erp_blocked_release": true,
+   "erp_message": "submit Purchase Receipt MAT-PRE-2026-00025 refused: 417 {\"exception\":\"erpnext.exceptions.QualityInspectionRejectedError: Row #1: Quality Inspection <a href=\\\"http://localhost/desk/quality-inspection/MAT-QA-2026-00025\\\">MAT-QA-2026-00025</a> was rejected for item PL A572-50 0.5000 x 96\",\"exc_type\":\"Q",
+   "assigned_to_qa": true
+  },
+  {
+   "case": "H10",
+   "release": false,
+   "codes": [
+    "CE_HIGH"
+   ],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00026",
+    "inspection": "MAT-QA-2026-00026"
+   },
+   "purchase_order": "PUR-ORD-2026-00026",
+   "purchase_receipt": "MAT-PRE-2026-00026",
+   "seconds_in_erp": 0.21,
+   "receipt_docstatus": 0,
+   "inspection_status": "Rejected",
+   "erp_blocked_release": true,
+   "erp_message": "submit Purchase Receipt MAT-PRE-2026-00026 refused: 417 {\"exception\":\"erpnext.exceptions.QualityInspectionRejectedError: Row #1: Quality Inspection <a href=\\\"http://localhost/desk/quality-inspection/MAT-QA-2026-00026\\\">MAT-QA-2026-00026</a> was rejected for item PL A572-50 0.7500 x 96\",\"exc_type\":\"Q",
+   "assigned_to_qa": true
+  },
+  {
+   "case": "H11",
+   "release": false,
+   "codes": [
+    "CHEM_HIGH"
+   ],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00027",
+    "inspection": "MAT-QA-2026-00027"
+   },
+   "purchase_order": "PUR-ORD-2026-00027",
+   "purchase_receipt": "MAT-PRE-2026-00027",
+   "seconds_in_erp": 0.21,
+   "receipt_docstatus": 0,
+   "inspection_status": "Rejected",
+   "erp_blocked_release": true,
+   "erp_message": "submit Purchase Receipt MAT-PRE-2026-00027 refused: 417 {\"exception\":\"erpnext.exceptions.QualityInspectionRejectedError: Row #1: Quality Inspection <a href=\\\"http://localhost/desk/quality-inspection/MAT-QA-2026-00027\\\">MAT-QA-2026-00027</a> was rejected for item PL A572-50 0.5000 x 96\",\"exc_type\":\"Q",
+   "assigned_to_qa": true
+  },
+  {
+   "case": "H12",
+   "release": false,
+   "codes": [
+    "ELONG_LOW"
+   ],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00028",
+    "inspection": "MAT-QA-2026-00028"
+   },
+   "purchase_order": "PUR-ORD-2026-00028",
+   "purchase_receipt": "MAT-PRE-2026-00028",
+   "seconds_in_erp": 0.26,
+   "receipt_docstatus": 0,
+   "inspection_status": "Rejected",
+   "erp_blocked_release": true,
+   "erp_message": "submit Purchase Receipt MAT-PRE-2026-00028 refused: 417 {\"exception\":\"erpnext.exceptions.QualityInspectionRejectedError: Row #1: Quality Inspection <a href=\\\"http://localhost/desk/quality-inspection/MAT-QA-2026-00028\\\">MAT-QA-2026-00028</a> was rejected for item PL A572-50 0.5000 x 18\",\"exc_type\":\"Q",
+   "assigned_to_qa": true
+  },
+  {
+   "case": "H13",
+   "release": false,
+   "codes": [
+    "NOT_CERTIFIED"
+   ],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00029",
+    "inspection": "MAT-QA-2026-00029"
+   },
+   "purchase_order": "PUR-ORD-2026-00029",
+   "purchase_receipt": "MAT-PRE-2026-00029",
+   "seconds_in_erp": 0.26,
+   "receipt_docstatus": 0,
+   "inspection_status": "Rejected",
+   "erp_blocked_release": true,
+   "erp_message": "submit Purchase Receipt MAT-PRE-2026-00029 refused: 417 {\"exception\":\"erpnext.exceptions.QualityInspectionRejectedError: Row #1: Quality Inspection <a href=\\\"http://localhost/desk/quality-inspection/MAT-QA-2026-00029\\\">MAT-QA-2026-00029</a> was rejected for item PL A36 0.5000 x 96\",\"exc_type\":\"Quali",
+   "assigned_to_qa": true
+  },
+  {
+   "case": "H14",
+   "release": false,
+   "codes": [
+    "CHEM_LOW",
+    "CHEM_RATIO"
+   ],
+   "erp": {
+    "receipt": "MAT-PRE-2026-00030",
+    "inspection": "MAT-QA-2026-00030"
+   },
+   "purchase_order": "PUR-ORD-2026-00030",
+   "purchase_receipt": "MAT-PRE-2026-00030",
+   "seconds_in_erp": 0.22,
+   "receipt_docstatus": 0,
+   "inspection_status": "Rejected",
+   "erp_blocked_release": true,
+   "erp_message": "submit Purchase Receipt MAT-PRE-2026-00030 refused: 417 {\"exception\":\"erpnext.exceptions.QualityInspectionRejectedError: Row #1: Quality Inspection <a href=\\\"http://localhost/desk/quality-inspection/MAT-QA-2026-00030\\\">MAT-QA-2026-00030</a> was rejected for item PL A572-50 0.2500 x 48\",\"exc_type\":\"Q",
+   "assigned_to_qa": true
+  }
+ ]
+}
