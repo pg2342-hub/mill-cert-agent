@@ -1,0 +1,28 @@
+{
+ "_source": "Limits as published in the editions cited per grade. A pilot loads the customer's current spec book in place of this file.",
+ "A36": {
+  "name": "ASTM A36/A36M carbon structural plate",
+  "chemistry_source": "ASTM A36/A36M-05 Table 2 (plates), public preview at cdn.standards.iteh.ai",
+  "tensile_source": "ASTM A36/A36M-14 Table 2, public preview at cdn.standards.iteh.ai",
+  "max_thickness_in": 0.75,
+  "chemistry_max": {"C": 0.25, "P": 0.04, "S": 0.05, "Si": 0.40},
+  "chemistry_min": {},
+  "mn_to_c_min": null,
+  "yield_min_ksi": 36, "tensile_min_ksi": 58, "tensile_max_ksi": 80,
+  "elong_min_pct": {"8": 20, "2": 23},
+  "wide_plate_elong_reduction": {"width_over_in": 24, "points": 2}
+ },
+ "A572-50": {
+  "name": "ASTM A572/A572M Grade 50 high-strength low-alloy plate",
+  "chemistry_source": "ASTM A572/A572M-07 Table 2 and footnote B, public preview at cdn.standards.iteh.ai",
+  "tensile_source": "SSAB ASTM A572 Grade 50 product page (yield 50 ksi min, tensile 65 ksi min, 18% in 8 in., 21% in 2 in., less 2 points over 24 in. wide)",
+  "max_thickness_in": 1.5,
+  "chemistry_max": {"C": 0.23, "Mn": 1.35, "P": 0.04, "S": 0.05, "Si": 0.40},
+  "chemistry_min": {"Mn": 0.80},
+  "mn_min_thin": {"thickness_at_or_below_in": 0.375, "min": 0.50},
+  "mn_to_c_min": 2.0,
+  "yield_min_ksi": 50, "tensile_min_ksi": 65, "tensile_max_ksi": null,
+  "elong_min_pct": {"8": 18, "2": 21},
+  "wide_plate_elong_reduction": {"width_over_in": 24, "points": 2}
+ }
+}

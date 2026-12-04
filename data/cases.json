@@ -1,0 +1,2281 @@
+[
+ {
+  "case": "P01",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "B421877",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Clean A572 Grade 50 cert.",
+  "receipt": {
+   "receipt_id": "PR-P01",
+   "po_number": "450081200",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A572-50",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "B421877"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P02",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "C11402",
+     "grade_codes": [
+      "A36"
+     ],
+     "grades_as_printed": "ASTM A36/A36M-19",
+     "product": "plate",
+     "thickness": 0.375,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 0.78,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 46.2,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 67.5,
+      "unit": "ksi"
+     },
+     "elongation_pct": 24.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Clean A36 cert.",
+  "receipt": {
+   "receipt_id": "PR-P02",
+   "po_number": "450081207",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A36",
+   "thickness_in": 0.375,
+   "width_in": 72,
+   "packing_heats": [
+    "C11402"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P03",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "7G2215",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.75,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "hund",
+  "scan": false,
+  "why": "Chemistry in hundredths, strength in psi.",
+  "receipt": {
+   "receipt_id": "PR-P03",
+   "po_number": "450081214",
+   "supplier": "Calumet Plate Works",
+   "grade": "A572-50",
+   "thickness_in": 0.75,
+   "width_in": 96,
+   "packing_heats": [
+    "7G2215"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P04",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "V60318",
+     "grade_codes": [
+      "A36"
+     ],
+     "grades_as_printed": "ASTM A36/A36M-19",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 46.2,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 67.5,
+      "unit": "ksi"
+     },
+     "elongation_pct": 24.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "metric",
+  "scan": false,
+  "why": "Metric cert: MPa and mm.",
+  "receipt": {
+   "receipt_id": "PR-P04",
+   "po_number": "450081221",
+   "supplier": "Ohio Valley Heavy Plate",
+   "grade": "A36",
+   "thickness_in": 0.5,
+   "width_in": 72,
+   "packing_heats": [
+    "V60318"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P05",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "B422010",
+     "grade_codes": [
+      "A36",
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A36/A36M-19 / A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.625,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Dual-certified A36 / A572-50, ordered as A572-50.",
+  "receipt": {
+   "receipt_id": "PR-P05",
+   "po_number": "450081228",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A572-50",
+   "thickness_in": 0.625,
+   "width_in": 96,
+   "packing_heats": [
+    "B422010"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P06",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "V60412",
+     "grade_codes": [
+      "A36",
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A36/A36M-19 / A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.75,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "metric",
+  "scan": false,
+  "why": "Dual-certified, ordered as A36, metric.",
+  "receipt": {
+   "receipt_id": "PR-P06",
+   "po_number": "450081235",
+   "supplier": "Ohio Valley Heavy Plate",
+   "grade": "A36",
+   "thickness_in": 0.75,
+   "width_in": 96,
+   "packing_heats": [
+    "V60412"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P07",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "B421901",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    },
+    {
+     "heat_number": "B421903",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    },
+    {
+     "heat_number": "B421904",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.27,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Three heats on one cert; a different heat on the cert fails, ours is clean.",
+  "receipt": {
+   "receipt_id": "PR-P07",
+   "po_number": "450081242",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A572-50",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "B421903"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P08",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "B422114",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 1.0,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.23,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Carbon exactly at the 0.23% maximum.",
+  "receipt": {
+   "receipt_id": "PR-P08",
+   "po_number": "450081249",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A572-50",
+   "thickness_in": 1.0,
+   "width_in": 96,
+   "packing_heats": [
+    "B422114"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P09",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "B422201",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 17.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Elongation 17% in 8 in. passes because plates over 24 in. wide get two points off the 18% minimum.",
+  "receipt": {
+   "receipt_id": "PR-P09",
+   "po_number": "450081256",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A572-50",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "B422201"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P10",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "7G2290",
+     "grade_codes": [
+      "A36"
+     ],
+     "grades_as_printed": "ASTM A36/A36M-19",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 46.2,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 67.5,
+      "unit": "ksi"
+     },
+     "elongation_pct": 24.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "hund",
+  "scan": false,
+  "why": "Packing list prints the heat with a dash; the cert does not.",
+  "receipt": {
+   "receipt_id": "PR-P10",
+   "po_number": "450081263",
+   "supplier": "Calumet Plate Works",
+   "grade": "A36",
+   "thickness_in": 0.5,
+   "width_in": 60,
+   "packing_heats": [
+    "7G-2290"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P11",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "B422233",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Order requires domestic melt; melted in USA.",
+  "receipt": {
+   "receipt_id": "PR-P11",
+   "po_number": "450081270",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A572-50",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "B422233"
+   ],
+   "domestic_melt_required": true,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P12",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "V60577",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.16,
+      "Mn": 1.1,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "metric",
+  "scan": false,
+  "why": "Order caps carbon equivalent at 0.45; this heat is under it.",
+  "receipt": {
+   "receipt_id": "PR-P12",
+   "po_number": "450081277",
+   "supplier": "Ohio Valley Heavy Plate",
+   "grade": "A572-50",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "V60577"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": 0.45
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P13",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "C11577",
+     "grade_codes": [
+      "A36"
+     ],
+     "grades_as_printed": "ASTM A36/A36M-19",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 46.2,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 67.5,
+      "unit": "ksi"
+     },
+     "elongation_pct": 24.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": true,
+  "why": "Scanned, crooked copy of a clean cert.",
+  "receipt": {
+   "receipt_id": "PR-P13",
+   "po_number": "450081284",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A36",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "C11577"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P14",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "7G2318",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "hund",
+  "scan": true,
+  "why": "Scanned hundredths layout.",
+  "receipt": {
+   "receipt_id": "PR-P14",
+   "po_number": "450081291",
+   "supplier": "Calumet Plate Works",
+   "grade": "A572-50",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "7G2318"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P15",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "V60601",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.625,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "metric",
+  "scan": true,
+  "why": "Scanned metric cert.",
+  "receipt": {
+   "receipt_id": "PR-P15",
+   "po_number": "450081298",
+   "supplier": "Ohio Valley Heavy Plate",
+   "grade": "A572-50",
+   "thickness_in": 0.625,
+   "width_in": 96,
+   "packing_heats": [
+    "V60601"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "P16",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "B422301",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.3125,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 0.62,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Manganese 0.62% passes: plates 3/8 in. and under need 0.50%, not 0.80%.",
+  "receipt": {
+   "receipt_id": "PR-P16",
+   "po_number": "450081305",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A572-50",
+   "thickness_in": 0.3125,
+   "width_in": 48,
+   "packing_heats": [
+    "B422301"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": true,
+   "codes": []
+  }
+ },
+ {
+  "case": "H01",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "B422350",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.26,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Carbon 0.26% over the 0.23% maximum.",
+  "receipt": {
+   "receipt_id": "PR-H01",
+   "po_number": "450081312",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A572-50",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "B422350"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": false,
+   "codes": [
+    "CHEM_HIGH"
+   ]
+  }
+ },
+ {
+  "case": "H02",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "7G2401",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 47.5,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "hund",
+  "scan": false,
+  "why": "Yield 47,500 psi under 50 ksi.",
+  "receipt": {
+   "receipt_id": "PR-H02",
+   "po_number": "450081319",
+   "supplier": "Calumet Plate Works",
+   "grade": "A572-50",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "7G2401"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": false,
+   "codes": [
+    "YIELD_LOW"
+   ]
+  }
+ },
+ {
+  "case": "H03",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "C11690",
+     "grade_codes": [
+      "A36"
+     ],
+     "grades_as_printed": "ASTM A36/A36M-19",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 46.2,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 82.0,
+      "unit": "ksi"
+     },
+     "elongation_pct": 24.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Tensile 82 ksi over the A36 80 ksi maximum.",
+  "receipt": {
+   "receipt_id": "PR-H03",
+   "po_number": "450081326",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A36",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "C11690"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": false,
+   "codes": [
+    "TENSILE_HIGH"
+   ]
+  }
+ },
+ {
+  "case": "H04",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "V60702",
+     "grade_codes": [
+      "A36"
+     ],
+     "grades_as_printed": "ASTM A36/A36M-19",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 34.8,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 67.5,
+      "unit": "ksi"
+     },
+     "elongation_pct": 24.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "metric",
+  "scan": true,
+  "why": "Yield 240 MPa is 34.8 ksi, under 36 ksi.",
+  "receipt": {
+   "receipt_id": "PR-H04",
+   "po_number": "450081333",
+   "supplier": "Ohio Valley Heavy Plate",
+   "grade": "A36",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "V60702"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": false,
+   "codes": [
+    "YIELD_LOW"
+   ]
+  }
+ },
+ {
+  "case": "H05",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "B422451",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Packing list says B422415; the cert covers B422451.",
+  "receipt": {
+   "receipt_id": "PR-H05",
+   "po_number": "450081340",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A572-50",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "B422415"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": false,
+   "codes": [
+    "HEAT_NOT_ON_CERT"
+   ]
+  }
+ },
+ {
+  "case": "H06",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "C11733",
+     "grade_codes": [
+      "A36"
+     ],
+     "grades_as_printed": "ASTM A36/A36M-19",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 46.2,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 67.5,
+      "unit": "ksi"
+     },
+     "elongation_pct": 24.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Cert certifies A36 only; the PO ordered A572-50.",
+  "receipt": {
+   "receipt_id": "PR-H06",
+   "po_number": "450081347",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A572-50",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "C11733"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": false,
+   "codes": [
+    "GRADE_NOT_CERTIFIED"
+   ]
+  }
+ },
+ {
+  "case": "H07",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "7G2477",
+     "grade_codes": [
+      "A36"
+     ],
+     "grades_as_printed": "ASTM A36/A36M-19",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.058,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 46.2,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 67.5,
+      "unit": "ksi"
+     },
+     "elongation_pct": 24.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "hund",
+  "scan": true,
+  "why": "Sulfur 58 thousandths (0.058%) over 0.05%.",
+  "receipt": {
+   "receipt_id": "PR-H07",
+   "po_number": "450081354",
+   "supplier": "Calumet Plate Works",
+   "grade": "A36",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "7G2477"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": false,
+   "codes": [
+    "CHEM_HIGH"
+   ]
+  }
+ },
+ {
+  "case": "H08",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "B422502",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.625,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Cert is for 5/8 in. plate; the PO line is 1/2 in.",
+  "receipt": {
+   "receipt_id": "PR-H08",
+   "po_number": "450081361",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A572-50",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "B422502"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": false,
+   "codes": [
+    "SIZE_MISMATCH"
+   ]
+  }
+ },
+ {
+  "case": "H09",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "V60788",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "MEXICO",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "metric",
+  "scan": false,
+  "why": "Order requires domestic melt; melted in Mexico.",
+  "receipt": {
+   "receipt_id": "PR-H09",
+   "po_number": "450081368",
+   "supplier": "Ohio Valley Heavy Plate",
+   "grade": "A572-50",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "V60788"
+   ],
+   "domestic_melt_required": true,
+   "ce_max": null
+  },
+  "expect": {
+   "release": false,
+   "codes": [
+    "MELT_FOREIGN"
+   ]
+  }
+ },
+ {
+  "case": "H10",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "B422588",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.75,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.2,
+      "Mn": 1.3,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Carbon equivalent 0.47 over the order's 0.45 cap.",
+  "receipt": {
+   "receipt_id": "PR-H10",
+   "po_number": "450081375",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A572-50",
+   "thickness_in": 0.75,
+   "width_in": 96,
+   "packing_heats": [
+    "B422588"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": 0.45
+  },
+  "expect": {
+   "release": false,
+   "codes": [
+    "CE_HIGH"
+   ]
+  }
+ },
+ {
+  "case": "H11",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "B422610",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    },
+    {
+     "heat_number": "B422611",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    },
+    {
+     "heat_number": "B422612",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.045,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": true,
+  "why": "Third heat on a scanned three-heat cert has phosphorus 0.045% over 0.04%.",
+  "receipt": {
+   "receipt_id": "PR-H11",
+   "po_number": "450081382",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A572-50",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "B422612"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": false,
+   "codes": [
+    "CHEM_HIGH"
+   ]
+  }
+ },
+ {
+  "case": "H12",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "7G2533",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 19.0,
+     "elongation_gauge": "2in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "hund",
+  "scan": false,
+  "why": "Elongation 19% in 2 in. under 21% on a narrow (18 in.) plate, where no width allowance applies.",
+  "receipt": {
+   "receipt_id": "PR-H12",
+   "po_number": "450081389",
+   "supplier": "Calumet Plate Works",
+   "grade": "A572-50",
+   "thickness_in": 0.5,
+   "width_in": 18,
+   "packing_heats": [
+    "7G2533"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": false,
+   "codes": [
+    "ELONG_LOW"
+   ]
+  }
+ },
+ {
+  "case": "H13",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": false,
+   "heats": [
+    {
+     "heat_number": "V60850",
+     "grade_codes": [
+      "A36"
+     ],
+     "grades_as_printed": "ASTM A36/A36M-19",
+     "product": "plate",
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.17,
+      "Mn": 1.05,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 46.2,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 67.5,
+      "unit": "ksi"
+     },
+     "elongation_pct": 24.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "metric",
+  "scan": true,
+  "why": "No certification statement or signature on the cert.",
+  "receipt": {
+   "receipt_id": "PR-H13",
+   "po_number": "450081396",
+   "supplier": "Ohio Valley Heavy Plate",
+   "grade": "A36",
+   "thickness_in": 0.5,
+   "width_in": 96,
+   "packing_heats": [
+    "V60850"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": false,
+   "codes": [
+    "NOT_CERTIFIED"
+   ]
+  }
+ },
+ {
+  "case": "H14",
+  "oracle": {
+   "is_mtr": true,
+   "mill": "",
+   "cert_number": "",
+   "customer_po": "",
+   "signed_or_certified": true,
+   "heats": [
+    {
+     "heat_number": "B422690",
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "product": "plate",
+     "thickness": 0.25,
+     "thickness_unit": "in",
+     "chemistry": {
+      "C": 0.21,
+      "Mn": 0.4,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "Cu": 0.28,
+      "Ni": 0.09,
+      "Cr": 0.1,
+      "Mo": 0.03,
+      "V": 0.002,
+      "Cb": 0.018,
+      "N": null
+     },
+     "chemistry_note": "",
+     "yield_strength": {
+      "value": 57.4,
+      "unit": "ksi"
+     },
+     "tensile_strength": {
+      "value": 74.8,
+      "unit": "ksi"
+     },
+     "elongation_pct": 21.0,
+     "elongation_gauge": "8in",
+     "melt_country": "USA",
+     "manufacture_country": ""
+    }
+   ],
+   "reading_notes": ""
+  },
+  "layout": "grid",
+  "scan": false,
+  "why": "Manganese 0.40% under the 0.50% minimum for thin plate, and Mn to C ratio 1.9 under 2 to 1.",
+  "receipt": {
+   "receipt_id": "PR-H14",
+   "po_number": "450081403",
+   "supplier": "Prairie River Steel, Plate Division",
+   "grade": "A572-50",
+   "thickness_in": 0.25,
+   "width_in": 48,
+   "packing_heats": [
+    "B422690"
+   ],
+   "domestic_melt_required": false,
+   "ce_max": null
+  },
+  "expect": {
+   "release": false,
+   "codes": [
+    "CHEM_LOW",
+    "CHEM_RATIO"
+   ]
+  }
+ }
+]

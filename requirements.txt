@@ -1,0 +1,6 @@
+anthropic>=0.80
+reportlab>=4
+pymupdf>=1.24
+pillow>=10
+requests>=2.31
+pytest>=8

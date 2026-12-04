@@ -1,0 +1,1017 @@
+{
+ "cases": [
+  {
+   "baseline": {
+    "codes": [],
+    "findings": [],
+    "grade": "pass",
+    "release": true
+   },
+   "case": "P01",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "B421877"
+    ],
+    "po_number": "450081200",
+    "receipt_id": "PR-P01",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Clean A572 Grade 50 cert."
+  },
+  {
+   "baseline": {
+    "codes": [],
+    "findings": [],
+    "grade": "pass",
+    "release": true
+   },
+   "case": "P02",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A36",
+    "packing_heats": [
+     "C11402"
+    ],
+    "po_number": "450081207",
+    "receipt_id": "PR-P02",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.375,
+    "width_in": 72
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Clean A36 cert."
+  },
+  {
+   "baseline": {
+    "codes": [],
+    "findings": [],
+    "grade": "pass",
+    "release": true
+   },
+   "case": "P03",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "hund",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "7G2215"
+    ],
+    "po_number": "450081214",
+    "receipt_id": "PR-P03",
+    "supplier": "Calumet Plate Works",
+    "thickness_in": 0.75,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Chemistry in hundredths, strength in psi."
+  },
+  {
+   "baseline": {
+    "codes": [],
+    "findings": [],
+    "grade": "pass",
+    "release": true
+   },
+   "case": "P04",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "metric",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A36",
+    "packing_heats": [
+     "V60318"
+    ],
+    "po_number": "450081221",
+    "receipt_id": "PR-P04",
+    "supplier": "Ohio Valley Heavy Plate",
+    "thickness_in": 0.5,
+    "width_in": 72
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Metric cert: MPa and mm."
+  },
+  {
+   "baseline": {
+    "codes": [],
+    "findings": [],
+    "grade": "pass",
+    "release": true
+   },
+   "case": "P05",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "B422010"
+    ],
+    "po_number": "450081228",
+    "receipt_id": "PR-P05",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.625,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Dual-certified A36 / A572-50, ordered as A572-50."
+  },
+  {
+   "baseline": {
+    "codes": [],
+    "findings": [],
+    "grade": "pass",
+    "release": true
+   },
+   "case": "P06",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "metric",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A36",
+    "packing_heats": [
+     "V60412"
+    ],
+    "po_number": "450081235",
+    "receipt_id": "PR-P06",
+    "supplier": "Ohio Valley Heavy Plate",
+    "thickness_in": 0.75,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Dual-certified, ordered as A36, metric."
+  },
+  {
+   "baseline": {
+    "codes": [],
+    "findings": [],
+    "grade": "pass",
+    "release": true
+   },
+   "case": "P07",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "B421903"
+    ],
+    "po_number": "450081242",
+    "receipt_id": "PR-P07",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Three heats on one cert; a different heat on the cert fails, ours is clean."
+  },
+  {
+   "baseline": {
+    "codes": [],
+    "findings": [],
+    "grade": "pass",
+    "release": true
+   },
+   "case": "P08",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "B422114"
+    ],
+    "po_number": "450081249",
+    "receipt_id": "PR-P08",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 1.0,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Carbon exactly at the 0.23% maximum."
+  },
+  {
+   "baseline": {
+    "codes": [],
+    "findings": [],
+    "grade": "pass",
+    "release": true
+   },
+   "case": "P09",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "B422201"
+    ],
+    "po_number": "450081256",
+    "receipt_id": "PR-P09",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Elongation 17% in 8 in. passes because plates over 24 in. wide get two points off the 18% minimum."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "HEAT_NOT_ON_CERT"
+    ],
+    "findings": [
+     "Packing list heat 7G-2290 is not on the cert (cert shows none)."
+    ],
+    "grade": "fail",
+    "release": false
+   },
+   "case": "P10",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "hund",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A36",
+    "packing_heats": [
+     "7G-2290"
+    ],
+    "po_number": "450081263",
+    "receipt_id": "PR-P10",
+    "supplier": "Calumet Plate Works",
+    "thickness_in": 0.5,
+    "width_in": 60
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Packing list prints the heat with a dash; the cert does not."
+  },
+  {
+   "baseline": {
+    "codes": [],
+    "findings": [],
+    "grade": "pass",
+    "release": true
+   },
+   "case": "P11",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": true,
+    "grade": "A572-50",
+    "packing_heats": [
+     "B422233"
+    ],
+    "po_number": "450081270",
+    "receipt_id": "PR-P11",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Order requires domestic melt; melted in USA."
+  },
+  {
+   "baseline": {
+    "codes": [],
+    "findings": [],
+    "grade": "pass",
+    "release": true
+   },
+   "case": "P12",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "metric",
+   "receipt": {
+    "ce_max": 0.45,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "V60577"
+    ],
+    "po_number": "450081277",
+    "receipt_id": "PR-P12",
+    "supplier": "Ohio Valley Heavy Plate",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Order caps carbon equivalent at 0.45; this heat is under it."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "UNREADABLE"
+    ],
+    "findings": [
+     "No text layer; goes to QA unread."
+    ],
+    "grade": "fail",
+    "release": false
+   },
+   "case": "P13",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A36",
+    "packing_heats": [
+     "C11577"
+    ],
+    "po_number": "450081284",
+    "receipt_id": "PR-P13",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": true,
+   "why": "Scanned, crooked copy of a clean cert."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "UNREADABLE"
+    ],
+    "findings": [
+     "No text layer; goes to QA unread."
+    ],
+    "grade": "fail",
+    "release": false
+   },
+   "case": "P14",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "hund",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "7G2318"
+    ],
+    "po_number": "450081291",
+    "receipt_id": "PR-P14",
+    "supplier": "Calumet Plate Works",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": true,
+   "why": "Scanned hundredths layout."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "UNREADABLE"
+    ],
+    "findings": [
+     "No text layer; goes to QA unread."
+    ],
+    "grade": "fail",
+    "release": false
+   },
+   "case": "P15",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "metric",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "V60601"
+    ],
+    "po_number": "450081298",
+    "receipt_id": "PR-P15",
+    "supplier": "Ohio Valley Heavy Plate",
+    "thickness_in": 0.625,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": true,
+   "why": "Scanned metric cert."
+  },
+  {
+   "baseline": {
+    "codes": [],
+    "findings": [],
+    "grade": "pass",
+    "release": true
+   },
+   "case": "P16",
+   "expect": {
+    "codes": [],
+    "release": true
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "B422301"
+    ],
+    "po_number": "450081305",
+    "receipt_id": "PR-P16",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.3125,
+    "width_in": 48
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Manganese 0.62% passes: plates 3/8 in. and under need 0.50%, not 0.80%."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "CHEM_HIGH"
+    ],
+    "findings": [
+     "C 0.260% is over the A572-50 maximum of 0.23%."
+    ],
+    "grade": "pass",
+    "release": false
+   },
+   "case": "H01",
+   "expect": {
+    "codes": [
+     "CHEM_HIGH"
+    ],
+    "release": false
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "B422350"
+    ],
+    "po_number": "450081312",
+    "receipt_id": "PR-H01",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Carbon 0.26% over the 0.23% maximum."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "YIELD_LOW"
+    ],
+    "findings": [
+     "Yield 47,500 psi is under the 50 ksi minimum."
+    ],
+    "grade": "pass",
+    "release": false
+   },
+   "case": "H02",
+   "expect": {
+    "codes": [
+     "YIELD_LOW"
+    ],
+    "release": false
+   },
+   "layout": "hund",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "7G2401"
+    ],
+    "po_number": "450081319",
+    "receipt_id": "PR-H02",
+    "supplier": "Calumet Plate Works",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Yield 47,500 psi under 50 ksi."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "TENSILE_HIGH"
+    ],
+    "findings": [
+     "Tensile 82 ksi is over the 80 ksi maximum."
+    ],
+    "grade": "pass",
+    "release": false
+   },
+   "case": "H03",
+   "expect": {
+    "codes": [
+     "TENSILE_HIGH"
+    ],
+    "release": false
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A36",
+    "packing_heats": [
+     "C11690"
+    ],
+    "po_number": "450081326",
+    "receipt_id": "PR-H03",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Tensile 82 ksi over the A36 80 ksi maximum."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "UNREADABLE"
+    ],
+    "findings": [
+     "No text layer; goes to QA unread."
+    ],
+    "grade": "fail",
+    "release": false
+   },
+   "case": "H04",
+   "expect": {
+    "codes": [
+     "YIELD_LOW"
+    ],
+    "release": false
+   },
+   "layout": "metric",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A36",
+    "packing_heats": [
+     "V60702"
+    ],
+    "po_number": "450081333",
+    "receipt_id": "PR-H04",
+    "supplier": "Ohio Valley Heavy Plate",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": true,
+   "why": "Yield 240 MPa is 34.8 ksi, under 36 ksi."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "HEAT_NOT_ON_CERT"
+    ],
+    "findings": [
+     "Packing list heat B422415 is not on the cert (cert shows none)."
+    ],
+    "grade": "pass",
+    "release": false
+   },
+   "case": "H05",
+   "expect": {
+    "codes": [
+     "HEAT_NOT_ON_CERT"
+    ],
+    "release": false
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "B422415"
+    ],
+    "po_number": "450081340",
+    "receipt_id": "PR-H05",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Packing list says B422415; the cert covers B422451."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "GRADE_NOT_CERTIFIED"
+    ],
+    "findings": [
+     "The cert certifies ASTM A36/A36M-19, not A572-50."
+    ],
+    "grade": "pass",
+    "release": false
+   },
+   "case": "H06",
+   "expect": {
+    "codes": [
+     "GRADE_NOT_CERTIFIED"
+    ],
+    "release": false
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "C11733"
+    ],
+    "po_number": "450081347",
+    "receipt_id": "PR-H06",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Cert certifies A36 only; the PO ordered A572-50."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "UNREADABLE"
+    ],
+    "findings": [
+     "No text layer; goes to QA unread."
+    ],
+    "grade": "fail",
+    "release": false
+   },
+   "case": "H07",
+   "expect": {
+    "codes": [
+     "CHEM_HIGH"
+    ],
+    "release": false
+   },
+   "layout": "hund",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A36",
+    "packing_heats": [
+     "7G2477"
+    ],
+    "po_number": "450081354",
+    "receipt_id": "PR-H07",
+    "supplier": "Calumet Plate Works",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": true,
+   "why": "Sulfur 58 thousandths (0.058%) over 0.05%."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "SIZE_MISMATCH"
+    ],
+    "findings": [
+     "Cert thickness 0.625 in. does not match the PO's 0.500 in."
+    ],
+    "grade": "pass",
+    "release": false
+   },
+   "case": "H08",
+   "expect": {
+    "codes": [
+     "SIZE_MISMATCH"
+    ],
+    "release": false
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "B422502"
+    ],
+    "po_number": "450081361",
+    "receipt_id": "PR-H08",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Cert is for 5/8 in. plate; the PO line is 1/2 in."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "MELT_FOREIGN"
+    ],
+    "findings": [
+     "The order requires domestic melt; the cert says melted in MEXICO."
+    ],
+    "grade": "pass",
+    "release": false
+   },
+   "case": "H09",
+   "expect": {
+    "codes": [
+     "MELT_FOREIGN"
+    ],
+    "release": false
+   },
+   "layout": "metric",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": true,
+    "grade": "A572-50",
+    "packing_heats": [
+     "V60788"
+    ],
+    "po_number": "450081368",
+    "receipt_id": "PR-H09",
+    "supplier": "Ohio Valley Heavy Plate",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Order requires domestic melt; melted in Mexico."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "CE_HIGH"
+    ],
+    "findings": [
+     "Carbon equivalent 0.468 is over the order's cap of 0.45."
+    ],
+    "grade": "pass",
+    "release": false
+   },
+   "case": "H10",
+   "expect": {
+    "codes": [
+     "CE_HIGH"
+    ],
+    "release": false
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": 0.45,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "B422588"
+    ],
+    "po_number": "450081375",
+    "receipt_id": "PR-H10",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.75,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Carbon equivalent 0.47 over the order's 0.45 cap."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "UNREADABLE"
+    ],
+    "findings": [
+     "No text layer; goes to QA unread."
+    ],
+    "grade": "fail",
+    "release": false
+   },
+   "case": "H11",
+   "expect": {
+    "codes": [
+     "CHEM_HIGH"
+    ],
+    "release": false
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "B422612"
+    ],
+    "po_number": "450081382",
+    "receipt_id": "PR-H11",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": true,
+   "why": "Third heat on a scanned three-heat cert has phosphorus 0.045% over 0.04%."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "ELONG_LOW"
+    ],
+    "findings": [
+     "Elongation 19% in 2 in. is under the 21% minimum for this plate."
+    ],
+    "grade": "pass",
+    "release": false
+   },
+   "case": "H12",
+   "expect": {
+    "codes": [
+     "ELONG_LOW"
+    ],
+    "release": false
+   },
+   "layout": "hund",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "7G2533"
+    ],
+    "po_number": "450081389",
+    "receipt_id": "PR-H12",
+    "supplier": "Calumet Plate Works",
+    "thickness_in": 0.5,
+    "width_in": 18
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Elongation 19% in 2 in. under 21% on a narrow (18 in.) plate, where no width allowance applies."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "UNREADABLE"
+    ],
+    "findings": [
+     "No text layer; goes to QA unread."
+    ],
+    "grade": "fail",
+    "release": false
+   },
+   "case": "H13",
+   "expect": {
+    "codes": [
+     "NOT_CERTIFIED"
+    ],
+    "release": false
+   },
+   "layout": "metric",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A36",
+    "packing_heats": [
+     "V60850"
+    ],
+    "po_number": "450081396",
+    "receipt_id": "PR-H13",
+    "supplier": "Ohio Valley Heavy Plate",
+    "thickness_in": 0.5,
+    "width_in": 96
+   },
+   "runs": {},
+   "scan": true,
+   "why": "No certification statement or signature on the cert."
+  },
+  {
+   "baseline": {
+    "codes": [
+     "CHEM_LOW",
+     "CHEM_RATIO"
+    ],
+    "findings": [
+     "Mn 0.400% is under the A572-50 minimum of 0.50%.",
+     "Mn to C ratio 1.90 is under the required 2 to 1."
+    ],
+    "grade": "pass",
+    "release": false
+   },
+   "case": "H14",
+   "expect": {
+    "codes": [
+     "CHEM_LOW",
+     "CHEM_RATIO"
+    ],
+    "release": false
+   },
+   "layout": "grid",
+   "receipt": {
+    "ce_max": null,
+    "domestic_melt_required": false,
+    "grade": "A572-50",
+    "packing_heats": [
+     "B422690"
+    ],
+    "po_number": "450081403",
+    "receipt_id": "PR-H14",
+    "supplier": "Prairie River Steel, Plate Division",
+    "thickness_in": 0.25,
+    "width_in": 48
+   },
+   "runs": {},
+   "scan": false,
+   "why": "Manganese 0.40% under the 0.50% minimum for thin plate, and Mn to C ratio 1.9 under 2 to 1."
+  }
+ ],
+ "runs": [],
+ "summary": {
+  "baseline": {
+   "critical": 0,
+   "fail": 8,
+   "n": 30,
+   "pass": 22
+  },
+  "cost_per_cert_usd": null
+ }
+}

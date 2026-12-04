@@ -1,0 +1,20 @@
+name: fetch-real
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pymupdf
+      - run: python scripts/fetch_real.py
+      - name: commit pages
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add data/real
+          git commit -m "Fetch public-record cert pages" || echo "no change"
+          git pull --rebase && git push
