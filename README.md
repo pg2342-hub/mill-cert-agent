@@ -1,5 +1,7 @@
 # mill-cert-agent
 
+[![ci](https://github.com/pg2342-hub/mill-cert-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/pg2342-hub/mill-cert-agent/actions/workflows/ci.yml)
+
 Checks steel mill test reports against grade and PO limits inside an ERP and holds receipts that miss.
 
 **Demo page:** https://pranavgudise.dev/mill-cert-agent/
@@ -9,6 +11,17 @@ When plate arrives at a metals service center, someone on the receiving desk rea
 1. **Claude reads the cert** (PDF or scan) and reports every heat with its chemistry, strength, elongation, size and melt country, in the units printed. It never decides anything.
 2. **Code checks the reading** against the grade limits (`data/grades.json`, with sources) and the PO line: heat match, grade coverage (dual certs count), size, chemistry including the Mn to C ratio, strength with unit conversion, elongation with the wide-plate allowance, carbon equivalent caps and domestic melt.
 3. **ERPNext acts:** the cert is attached and a Quality Inspection logs each reading. A clean cert releases the receipt into stock. Any finding rejects the inspection, so ERPNext itself refuses to post the receipt; the agent comments the findings, assigns the receipt to QA and drafts the note to the mill for a person to send.
+
+## Results
+
+| | Right decisions (30 labeled certs) | Bad certs released |
+|---|---|---|
+| Claude reads, code checks (3 runs) | 30, 30, 30 | 0 |
+| Template parser baseline | 22 | 0 (the 7 scans go to QA unread) |
+
+- About $0.014 per cert, including the drafted note to the mill, through the Message Batches API.
+- Four real certs from a public Michigan DOT document: every field matched a hand transcription on all three runs. Two documents for heat 362948 disagree on silicon (0.26% and 0.2069%), and the agent flags it.
+- ERPNext 16.62 in GitHub Actions: 16 of 16 clean receipts posted, 14 of 14 held receipts rejected at inspection and assigned to QA, and ERPNext refused to post all 14 when tried anyway (`runs/erp/ledger.json`).
 
 ## What is in here
 

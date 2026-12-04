@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -191,16 +192,47 @@ def margin_chart():
     return "".join(out), len(pts)
 
 
+def erp_table():
+    rows = LEDGER["rows"]
+    if not rows:
+        return ""
+    rel = [r for r in rows if r["release"]]
+    hold = [r for r in rows if not r["release"]]
+    posted = sum(1 for r in rel if r["receipt_docstatus"] == 1 and r["inspection_status"] == "Accepted")
+    blocked = sum(1 for r in hold if r.get("erp_blocked_release"))
+    assigned = sum(1 for r in hold if r.get("assigned_to_qa"))
+    secs = sorted(r["seconds_in_erp"] for r in rows)
+    med = secs[len(secs) // 2]
+    ex = next((r for r in hold if r.get("erp_blocked_release")), None)
+    msg = ""
+    if ex:
+        m = re.search(r"QualityInspectionRejectedError", ex.get("erp_message", ""))
+        msg = (f'<p class="note">Example: {E(ex["case"])} held as {E(", ".join(ex["codes"]))}. Posting receipt {E(ex["purchase_receipt"])} anyway returned '
+               f'<code>{"QualityInspectionRejectedError" if m else "an error"}</code>, so the steel stays out of stock until QA acts.</p>')
+    return (f'<div class="scroll"><table class="t"><thead><tr><th>What the agent did</th><th>In ERPNext</th><th>Receipts</th></tr></thead><tbody>'
+            f'<tr><td>Released a clean cert</td><td>Quality Inspection accepted; purchase receipt posted to stock</td><td class="n" style="white-space:nowrap">{posted} of {len(rel)}</td></tr>'
+            f'<tr><td>Held a cert</td><td>Quality Inspection rejected; comment with the findings and the draft mill note; assigned to QA</td><td class="n" style="white-space:nowrap">{assigned} of {len(hold)}</td></tr>'
+            f'<tr><td>Tried to post a held receipt anyway</td><td>ERPNext refused, because the inspection was rejected</td><td class="n" style="white-space:nowrap">{blocked} of {len(hold)}</td></tr>'
+            f'</tbody></table></div><p class="note">Every receipt has the cert attached. Median time spent in ERPNext per receipt: {med:.2f} seconds.</p>{msg}')
+
+
 def real_section():
     real = RES.get("real") or {}
     rows = ""
     for d in real.get("docs", []):
-        v = d["runs"].get(MAIN) if MAIN else None
-        res = f'{v["right"]} of {v["total"]} fields right' + (f' (missed: {", ".join(v["wrong"])})' if v and v["wrong"] else "") if v else "not run yet"
+        rs = [d["runs"][k] for k in sorted(d["runs"])]
+        if not rs:
+            res = "not run yet"
+        elif all(not v["wrong"] for v in rs):
+            res = f'{rs[0]["total"]} of {rs[0]["total"]} fields right on all {len(rs)} runs'
+        else:
+            res = "; ".join(f'run {i+1}: {v["right"]} of {v["total"]}' + (f' (missed {", ".join(v["wrong"])})' if v["wrong"] else "") for i, v in enumerate(rs))
         rows += (f'<tr><td class="n">{d["id"]}</td><td><a href="real/{Path(d["source"]).name if False else ""}"></a>{E(d["source"])}</td>'
                  f'<td>{E(d["trap"])}</td><td>{E(res)}</td></tr>')
     cross = real.get("same_heat_check", {})
-    by_run = cross.get("by_run", {}).get(MAIN, []) if MAIN else []
+    runs = cross.get("by_run", {})
+    by_run = [k for k in sorted(runs) if runs[k]]
+    by_run = by_run if runs and len(by_run) == len(runs) else []
     return rows, by_run, cross.get("from_hand_transcription", [])
 
 
@@ -227,7 +259,10 @@ def main():
 .tile.hold{{border-color:var(--ink)}}
 .tile.wrong{{border-style:dashed}}
 .tile.crit{{background:var(--ink);color:var(--paper)}}
+@media (max-width:640px){{.board{{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px;gap:6px}}.sbar div{{padding:12px}}.sbar b{{font-size:28px}}.vhead .seg button{{padding:0 10px;font-size:13px}}}}
 .tile:focus-visible,.tile[aria-pressed=true]{{outline:2px solid var(--ink);outline-offset:2px}}
+.board .tile[aria-pressed=true]{{color:var(--ink);background:var(--paper)}}.board .tile.rel[aria-pressed=true]{{background:var(--green-wash)}}
+.board .tile.crit[aria-pressed=true]{{background:var(--ink);color:var(--paper)}}
 .tid{{font:500 13px/1 var(--mono)}}.tid i{{font-style:normal;font-weight:400;font-size:11px;border:1px solid currentColor;border-radius:999px;padding:1px 5px;margin-left:4px}}
 .tg,.ts{{color:var(--ink-2)}}.tile.crit .tg,.tile.crit .ts{{color:inherit;opacity:.8}}
 .tst{{font-weight:500}}.tc{{font-size:12px;color:var(--ink-2)}}
@@ -256,7 +291,7 @@ svg .stem{{stroke:var(--rule)}}svg .dg{{fill:var(--green)}}svg .db{{fill:var(--i
 </div>
 
 <section class="verdict" id="board" aria-labelledby="board-h">
- <div class="vhead"><h2 id="board-h">30 deliveries on the receiving dock</h2>
+ <div class="vhead"><h2 id="board-h">Receiving QA board, 30 deliveries</h2>
  <div class="seg" role="radiogroup" aria-label="Who read the certs">
   <button type="button" role="radio" aria-checked="true" data-who="{MAIN}">Claude reads the cert</button>
   <button type="button" role="radio" aria-checked="false" data-who="baseline">Template parser</button></div></div>
@@ -279,11 +314,12 @@ svg .stem{{stroke:var(--rule)}}svg .dg{{fill:var(--green)}}svg .db{{fill:var(--i
 
 <h2 id="real">Real certs from public records</h2>
 <p class="note">Four pages from a public state DOT document: a faxed mill certification, a mill's certified material test report, a service center's dot-matrix test report, and a mill letter about one heat. Claude's reading is compared with a hand transcription, field by field.</p>
-<div class="scroll"><table class="t"><thead><tr><th>#</th><th>Document</th><th>What makes it hard</th><th>Claude, run 1</th></tr></thead><tbody>{real_rows}</tbody></table></div>
-<div class="callout"><p class="point"><b>The same heat, two documents, two silicon values.</b> The service center's re-typed report and the mill's own letter describe heat 362948. {E("; ".join(cross_truth)) or "No difference"} in the hand transcription{(", and Claude's reading flags the same difference" if cross_run else "") if MAIN else ""}. A cross-document check like this is the kind of thing a receiving desk rarely has time for.</p></div>
+<div class="scroll"><table class="t"><thead><tr><th>#</th><th>Document</th><th>What makes it hard</th><th>Claude, three runs</th></tr></thead><tbody>{real_rows}</tbody></table></div>
+<div class="callout"><p class="point"><b>The same heat, two documents, two silicon values.</b> The service center's re-typed report and the mill's own letter describe heat 362948. {E("; ".join(cross_truth)) or "No difference"} in the hand transcription{(f", and Claude's reading flags the same difference on all {len(cross_run)} runs" if cross_run else "") if MAIN else ""}. A cross-document check like this is the kind of thing a receiving desk rarely has time for.</p></div>
 
 <h2 id="erp">Inside ERPNext</h2>
-<p class="note">{"ERPNext " + E(str(LEDGER.get("erpnext_version"))) + " ran in GitHub Actions. " if LEDGER.get("erpnext_version") else ""}{f"Of {held_n} held receipts, ERPNext refused to post {ledger_n} when tried after the hold, because their Quality Inspection was rejected." if held_n else "The ERPNext run is recorded by the erp workflow."}</p>
+<p class="note">{"ERPNext " + E(str(LEDGER.get("erpnext_version"))) + " ran in GitHub Actions from the official frappe_docker setup, seeded with a supplier, an item and a purchase order for each delivery. The agent used Claude's run 1 readings and the ERPNext REST API. " if LEDGER.get("erpnext_version") else "The ERPNext run is recorded by the erp workflow."}</p>
+{erp_table()}
 </div>
 <aside class="side" aria-label="About this build">
  <nav aria-label="On this page"><a href="#board">The dock</a><a href="#how">How a receipt moves</a><a href="#runs">Three runs</a><a href="#margin">Margin to limit</a><a href="#real">Real certs</a><a href="#erp">Inside ERPNext</a></nav>
