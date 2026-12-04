@@ -38,7 +38,7 @@ For every heat on the document, report:
 
 Also report the mill name, the certificate number, the customer PO number printed on the cert (or ""), and whether the document carries a certification statement or signature that the results are correct (signed_or_certified).
 
-If a value is unreadable, use null and say so in reading_notes. Never guess a number. If the document is not a mill test report, set is_mtr to false and leave heats empty."""
+If a value is unreadable, use null and say so in reading_notes. Never guess a number. If the document is not a mill test report, set is_mtr to false. If it still prints a heat number with chemistry (a melt letter, for example), report that heat with whatever it prints; otherwise leave heats empty."""
 
 NUM = {"anyOf": [{"type": "number"}, {"type": "null"}]}
 STRENGTH = {"type": "object", "additionalProperties": False, "required": ["value", "unit"],
@@ -88,9 +88,16 @@ NOTE_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["em
                "properties": {"email": {"type": "string"}}}
 
 
+# A prompt or schema change gets new keys, so old recordings are never replayed against a new prompt.
+PROMPT_VERSION = {
+    "extract": hashlib.sha256((EXTRACT_SYSTEM + json.dumps(EXTRACT_SCHEMA, sort_keys=True)).encode()).hexdigest()[:8],
+    "note": hashlib.sha256((NOTE_SYSTEM + json.dumps(NOTE_SCHEMA, sort_keys=True)).encode()).hexdigest()[:8],
+}
+
+
 def key(kind: str, payload: bytes | str) -> str:
     b = payload if isinstance(payload, bytes) else payload.encode()
-    return hashlib.sha256(kind.encode() + b"\n" + b).hexdigest()[:16]
+    return hashlib.sha256(f"{kind}:{PROMPT_VERSION[kind]}".encode() + b"\n" + b).hexdigest()[:16]
 
 
 def extract_params(pdf: bytes) -> dict:

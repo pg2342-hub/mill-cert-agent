@@ -63,10 +63,12 @@ def item_code(r: Receipt) -> str:
 def seed(erp: ERPNextClient, cases: list[dict]) -> dict:
     out = {}
     group = erp.list("Item Group", {"is_group": 0})[0]["name"]
+    if not erp.list("Supplier Group", {"name": "Steel Mills"}):
+        erp.insert("Supplier Group", {"supplier_group_name": "Steel Mills", "parent_supplier_group": "All Supplier Groups"})
     for c in cases:
         r = Receipt(**c["receipt"])
         if not erp.list("Supplier", {"name": r.supplier}):
-            erp.insert("Supplier", {"supplier_name": r.supplier, "supplier_group": "All Supplier Groups"})
+            erp.insert("Supplier", {"supplier_name": r.supplier, "supplier_group": "Steel Mills"})
         code = item_code(r)
         if not erp.list("Item", {"name": code}):
             erp.insert("Item", {"item_code": code, "item_name": code, "item_group": group, "stock_uom": "Nos",
