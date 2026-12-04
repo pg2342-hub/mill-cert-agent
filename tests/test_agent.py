@@ -49,3 +49,15 @@ def test_note_checks():
     r = Receipt(**CASES[0]["receipt"])
     assert note_ok("Please fix [heat]", r)
     assert not note_ok(f"PO {r.po_number}, heat {r.packing_heats[0]}. Receiving Quality", r)
+
+
+def test_strength_unit_misread_is_held():
+    from millcert.checks import Receipt, check_heat
+    r = Receipt(receipt_id="T1", po_number="1", supplier="S", grade="A572-50", thickness_in=0.5, width_in=96,
+                packing_heats=["X1"])
+    h = {"heat_number": "X1", "grade_codes": ["A572-50"], "thickness": 0.5, "thickness_unit": "in",
+         "chemistry": {"C": 0.17, "Mn": 1.05, "P": 0.012, "S": 0.006, "Si": 0.22},
+         "yield_strength": {"value": 345, "unit": "ksi"}, "tensile_strength": {"value": 75, "unit": "ksi"},
+         "elongation_pct": 22, "elongation_gauge": "8in", "melt_country": "USA"}
+    codes = [c for c, _ in check_heat(r, h)]
+    assert "READ_CHECK" in codes and "MISSING_VALUE" not in codes

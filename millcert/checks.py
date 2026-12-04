@@ -129,12 +129,24 @@ def check_heat(r: Receipt, h: dict, label: str = "") -> list[tuple[str, str]]:
         tt = to_ksi(ts.get("value"), ts.get("unit")) if ts.get("unit") != "unknown" else None
     except ValueError:
         y = tt = None
+    # Plausibility: structural plate yield and tensile sit well inside 20 to 150 ksi. A value outside that
+    # range usually means the unit was misread (345 MPa reported as ksi), so QA re-reads it.
+    for name, v, raw in (("Yield", y, ys), ("Tensile", tt, ts)):
+        if v is not None and not 20 <= v <= 150:
+            out.append(("READ_CHECK", f"{pre}{name} reads {fmt_strength(raw)}, which is not plausible for plate; QA re-reads the cert."))
+    if y is not None and not 20 <= y <= 150:
+        y = None
+    if tt is not None and not 20 <= tt <= 150:
+        tt = None
     if y is None:
-        out.append(("MISSING_VALUE", f"{pre}Yield strength is not readable."))
+        if not any(c == "READ_CHECK" and "Yield" in m for c, m in out):
+            out.append(("MISSING_VALUE", f"{pre}Yield strength is not readable."))
     elif y < spec["yield_min_ksi"] - 1e-9:
         out.append(("YIELD_LOW", f"{pre}Yield {fmt_strength(ys)} is under the {spec['yield_min_ksi']} ksi minimum."))
-    if tt is None:
+    if tt is None and not any(c == "READ_CHECK" and "Tensile" in m for c, m in out):
         out.append(("MISSING_VALUE", f"{pre}Tensile strength is not readable."))
+    elif tt is None:
+        pass
     else:
         if tt < spec["tensile_min_ksi"] - 1e-9:
             out.append(("TENSILE_LOW", f"{pre}Tensile {fmt_strength(ts)} is under the {spec['tensile_min_ksi']} ksi minimum."))
