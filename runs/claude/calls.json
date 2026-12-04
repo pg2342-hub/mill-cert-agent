@@ -1,4 +1,75 @@
 {
+ "run1:06d063fe2b94ba75": {
+  "batch_wall_s": 364,
+  "cost_usd": 0.0142,
+  "kind": "extract",
+  "label": "H13",
+  "model": "claude-opus-5-5",
+  "out": {
+   "cert_number": "MTR-197102",
+   "customer_po": "450081396",
+   "heats": [
+    {
+     "chemistry": {
+      "C": 0.17,
+      "Cb": 0.018,
+      "Cr": 0.1,
+      "Cu": 0.28,
+      "Mn": 1.05,
+      "Mo": 0.03,
+      "N": null,
+      "Ni": 0.09,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "V": 0.002
+     },
+     "chemistry_note": "Chemistry was printed in weight percent, so no conversion was needed. Cb is taken from the column printed as Nb %. N is not reported.",
+     "elongation_gauge": "50mm",
+     "elongation_pct": 30,
+     "grade_codes": [
+      "A36"
+     ],
+     "grades_as_printed": "ASTM A36",
+     "heat_number": "V60850",
+     "manufacture_country": "USA",
+     "melt_country": "USA",
+     "product": "",
+     "tensile_strength": {
+      "unit": "MPa",
+      "value": 465
+     },
+     "thickness": 12.7,
+     "thickness_unit": "mm",
+     "yield_strength": {
+      "unit": "MPa",
+      "value": 319
+     }
+    }
+   ],
+   "is_mtr": true,
+   "mill": "Ohio Valley Heavy Plate",
+   "reading_notes": "The header reads 'INSPECTION CERTIFICATE EN 10204 3.1 / MILL TEST CERTIFICATE'. However, the body states 'Results for information. This report is not a certificate of compliance.' No signature or certification statement appears, so signed_or_certified is false. Receiving should review this before accepting the cert. Two elongation values are printed: A50 is 30% (50 mm gauge), which is the value reported, and A200 is 24% (200 mm gauge). Yield is printed as ReH (upper yield). The document notes that test pieces were transverse. The product form is not explicitly printed; the mill name suggests plate, but product is left blank. Ship-to is 'Service center, Chicago IL'. The country lines read 'Steel melted in: USA' and 'Rolled in: USA'.",
+   "signed_or_certified": false
+  },
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2763,
+   "inference_geo": "global",
+   "input_tokens": 1600,
+   "output_tokens": 1072,
+   "output_tokens_details": {
+    "thinking_tokens": 411
+   },
+   "server_tool_use": null,
+   "service_tier": "batch",
+   "speed": "standard"
+  }
+ },
  "run1:161ae080e2d8fa4d": {
   "batch_wall_s": 323,
   "cost_usd": 0.01184,
@@ -135,6 +206,39 @@
    "output_tokens": 714,
    "output_tokens_details": {
     "thinking_tokens": 151
+   },
+   "server_tool_use": null,
+   "service_tier": "batch",
+   "speed": "standard"
+  }
+ },
+ "run1:2436b9f27e2b38f0": {
+  "batch_wall_s": 364,
+  "cost_usd": 0.01596,
+  "kind": "extract",
+  "label": "R4",
+  "model": "claude-opus-5-5",
+  "out": {
+   "cert_number": "",
+   "customer_po": "",
+   "heats": [],
+   "is_mtr": false,
+   "mill": "ArcelorMittal Indiana Harbor (Flat Carbon), East Chicago, IN",
+   "reading_notes": "This is not a mill test report. It is a signed melt-origin letter dated June 21, 2013, from Thomas Godfroy, Manager - Quality Systems, ArcelorMittal Indiana Harbor, addressed to Horizon Steel Company (Shelby Township, MI), attention Jim. It states that heat 362948 (coil number 06902128) was melted/smelted at the Indiana Harbor facility. Per instructions, no heats are reported. The letter gives no grade, product, thickness, yield, tensile, elongation, cert number or PO. It does include a heat chemistry table with columns C, Mn, P, S, Si, Cu, Sn, Ni, Cr, Mo, V, Al, Cb, B, Ti, N, Sb and Ca. The scan is poor: each value wraps onto a second line of digits, so the exact figures cannot be read reliably. A tentative reading is C 0.240(9?), Mn 1.3(1?), P 0.00(9?), S 0.001(5?), Si 0.206(9?), Cu 0.007(6?), Sn 0.000(3?), Ni 0.006(3?), Cr 0.246(1?), Mo 0.00(2?), V 0.001(2?), Al 0.040(2?), Cb 0.000(8?), B 0.000(1?), Ti 0.001(9?), N 0.004(9?), Sb 0.000(4?), Ca 0.001(8?). These should be verified against the original or a full MTR. Request the actual mill test report for heat 362948 / coil 06902128 to get the grade and mechanical properties.",
+   "signed_or_certified": true
+  },
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2763,
+   "inference_geo": "global",
+   "input_tokens": 1885,
+   "output_tokens": 1191,
+   "output_tokens_details": {
+    "thinking_tokens": 566
    },
    "server_tool_use": null,
    "service_tier": "batch",
@@ -621,6 +725,77 @@
    "speed": "standard"
   }
  },
+ "run1:3a3f01d1f86c5cad": {
+  "batch_wall_s": 364,
+  "cost_usd": 0.01804,
+  "kind": "extract",
+  "label": "R1",
+  "model": "claude-opus-5-5",
+  "out": {
+   "cert_number": "",
+   "customer_po": "136521",
+   "heats": [
+    {
+     "chemistry": {
+      "C": 0.42,
+      "Cb": 0.001,
+      "Cr": 0.05,
+      "Cu": 0.08,
+      "Mn": 0.89,
+      "Mo": 0.01,
+      "N": 0.0065,
+      "Ni": 0.04,
+      "P": 0.005,
+      "S": 0.015,
+      "Si": 0.24,
+      "V": 0.003
+     },
+     "chemistry_note": "Chemistry printed in percent except N, printed as 65 ppm and converted to 0.0065%. Also reported but not in schema: Al 0.003%, Pb 0.000%, Sn 0.005%, Ca 0.0002%, B 0.0004%, Ti 0.004%.",
+     "elongation_gauge": "unknown",
+     "elongation_pct": null,
+     "grade_codes": [
+      "OTHER"
+     ],
+     "grades_as_printed": "1039ML1 (Special Bar Quality)",
+     "heat_number": "NF13101172",
+     "manufacture_country": "United States",
+     "melt_country": "United States",
+     "product": ".7656-49/64 Round Coil 1039ML1",
+     "tensile_strength": {
+      "unit": "unknown",
+      "value": null
+     },
+     "thickness": 0.7656,
+     "thickness_unit": "in",
+     "yield_strength": {
+      "unit": "unknown",
+      "value": null
+     }
+    }
+   ],
+   "is_mtr": true,
+   "mill": "Nucor Steel Nebraska (Nucor Corporation), Norfolk, NE",
+   "reading_notes": "There is no certificate number on the document. The handwritten '28145' is a receiving RM# added by the customer. No mechanical properties (yield, tensile, elongation) are reported. The size is a diameter of .7656 in (49/64 in) round coil, and I reported it as the thickness. Statement 1 says all manufacturing processes, including melting, were performed in the United States. The cert has a mill certification statement and is signed by Jim Hill, Division Metallurgist. Roll date 3/24/2013, melt date 3/22/2013. Lot NF1310117211, sales order 127462.9, quantity shipped 147,175 lbs. This is page 1 of 2; page 2 was not provided. The handwritten receiving and certification checks are customer annotations. The text layer is garbled: P (0.005% vs 0.006%), Cr (0.05% vs 0.06%) and the PO (136521) were read from the image, so these values carry slight uncertainty.",
+   "signed_or_certified": true
+  },
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2763,
+   "inference_geo": "global",
+   "input_tokens": 3032,
+   "output_tokens": 1170,
+   "output_tokens_details": {
+    "thinking_tokens": 370
+   },
+   "server_tool_use": null,
+   "service_tier": "batch",
+   "speed": "standard"
+  }
+ },
  "run1:40d0d430b242fd71": {
   "batch_wall_s": 323,
   "cost_usd": 0.00334,
@@ -882,6 +1057,148 @@
    "output_tokens": 806,
    "output_tokens_details": {
     "thinking_tokens": 180
+   },
+   "server_tool_use": null,
+   "service_tier": "batch",
+   "speed": "standard"
+  }
+ },
+ "run1:52d2e1727b0ff017": {
+  "batch_wall_s": 364,
+  "cost_usd": 0.01151,
+  "kind": "extract",
+  "label": "P14",
+  "model": "claude-opus-5-5",
+  "out": {
+   "cert_number": "MTR-868965",
+   "customer_po": "450081291",
+   "heats": [
+    {
+     "chemistry": {
+      "C": 0.17,
+      "Cb": 0.018,
+      "Cr": 0.1,
+      "Cu": 0.28,
+      "Mn": 1.05,
+      "Mo": 0.03,
+      "N": null,
+      "Ni": 0.09,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "V": 0.002
+     },
+     "chemistry_note": "The header states C, Mn, Si, Cu, Ni, Cr and Mo are printed x100, so these were divided by 100 (e.g. C 17 = 0.17%, Mn 105 = 1.05%). P, S, V and Cb are printed x1000, so these were divided by 1000 (e.g. P 12 = 0.012%, Cb 18 = 0.018%). Nitrogen is not reported.",
+     "elongation_gauge": "2in",
+     "elongation_pct": 26,
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "A572-21 GR50",
+     "heat_number": "7G2318",
+     "manufacture_country": "",
+     "melt_country": "USA",
+     "product": "HOT ROLLED PLATE",
+     "tensile_strength": {
+      "unit": "psi",
+      "value": 74800
+     },
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "yield_strength": {
+      "unit": "psi",
+      "value": 57400
+     }
+    }
+   ],
+   "is_mtr": true,
+   "mill": "Calumet Plate Works",
+   "reading_notes": "Single heat, single-page certificate. Gauge printed as 0.5000\". Country of manufacture/rolling is not stated; only the country of melt (USA) is printed. The certification statement is signed by R. Kowalczyk, Quality Assurance Manager. All values were legible.",
+   "signed_or_certified": true
+  },
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2763,
+   "inference_geo": "global",
+   "input_tokens": 1600,
+   "output_tokens": 803,
+   "output_tokens_details": {
+    "thinking_tokens": 221
+   },
+   "server_tool_use": null,
+   "service_tier": "batch",
+   "speed": "standard"
+  }
+ },
+ "run1:586aede765517c34": {
+  "batch_wall_s": 364,
+  "cost_usd": 0.0108,
+  "kind": "extract",
+  "label": "H04",
+  "model": "claude-opus-5-5",
+  "out": {
+   "cert_number": "MTR-758508",
+   "customer_po": "450081333",
+   "heats": [
+    {
+     "chemistry": {
+      "C": 0.17,
+      "Cb": 0.018,
+      "Cr": 0.1,
+      "Cu": 0.28,
+      "Mn": 1.05,
+      "Mo": 0.03,
+      "N": null,
+      "Ni": 0.09,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "V": 0.002
+     },
+     "chemistry_note": "Chemistry printed directly in weight percent; no conversion applied. Nb (niobium) reported as Cb. Nitrogen not reported.",
+     "elongation_gauge": "50mm",
+     "elongation_pct": 30,
+     "grade_codes": [
+      "A36"
+     ],
+     "grades_as_printed": "ASTM A36",
+     "heat_number": "V60702",
+     "manufacture_country": "USA",
+     "melt_country": "USA",
+     "product": "Plate",
+     "tensile_strength": {
+      "unit": "MPa",
+      "value": 465
+     },
+     "thickness": 12.7,
+     "thickness_unit": "mm",
+     "yield_strength": {
+      "unit": "MPa",
+      "value": 240
+     }
+    }
+   ],
+   "is_mtr": true,
+   "mill": "Ohio Valley Heavy Plate",
+   "reading_notes": "Single heat. The product is inferred as plate from the mill name, Ohio Valley Heavy Plate; no product description is printed on the line. Yield is reported as ReH (upper yield) 240 MPa and tensile as Rm 465 MPa. Two elongation values are printed: A50 = 30% on a 50 mm gauge (the one reported above) and A200 = 24% on a 200 mm gauge. The test pieces are noted as transverse. The cert is headed 'EN 10204 3.1 / Mill Test Certificate' and carries a certification statement signed by R. Kowalczyk, Quality Assurance Manager. Ship to: Service center, Chicago IL.",
+   "signed_or_certified": true
+  },
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2763,
+   "inference_geo": "global",
+   "input_tokens": 1600,
+   "output_tokens": 732,
+   "output_tokens_details": {
+    "thinking_tokens": 111
    },
    "server_tool_use": null,
    "service_tier": "batch",
@@ -1405,6 +1722,77 @@
    "speed": "standard"
   }
  },
+ "run1:8dfc2cd898852a2e": {
+  "batch_wall_s": 364,
+  "cost_usd": 0.01663,
+  "kind": "extract",
+  "label": "R2",
+  "model": "claude-opus-5-5",
+  "out": {
+   "cert_number": "",
+   "customer_po": "P004691-1",
+   "heats": [
+    {
+     "chemistry": {
+      "C": 0.46,
+      "Cb": 0.001,
+      "Cr": 0.15,
+      "Cu": 0.17,
+      "Mn": 0.76,
+      "Mo": 0.03,
+      "N": null,
+      "Ni": 0.08,
+      "P": 0.016,
+      "S": 0.03,
+      "Si": 0.25,
+      "V": 0.06
+     },
+     "chemistry_note": "Chemistry printed directly in weight percent; no conversion. Cb reported from the Nb column (Nb = Cb). N not reported. Also printed: Sn 0.008, Al 0.000.",
+     "elongation_gauge": "unknown",
+     "elongation_pct": null,
+     "grade_codes": [
+      "OTHER"
+     ],
+     "grades_as_printed": "1045; SAE 1045; ASTM E381-01; RMS 021 DATED 9/28/06",
+     "heat_number": "M52134",
+     "manufacture_country": "",
+     "melt_country": "",
+     "product": "Round bar, 1\" RND, length 24' 10 1/2\"",
+     "tensile_strength": {
+      "unit": "unknown",
+      "value": null
+     },
+     "thickness": 1,
+     "thickness_unit": "in",
+     "yield_strength": {
+      "unit": "unknown",
+      "value": null
+     }
+    }
+   ],
+   "is_mtr": true,
+   "mill": "Gerdau Special Steel North America (Gerdau Monroe, Monroe, MI)",
+   "reading_notes": "Only page 1 was provided. It is marked 'CONTINUED ON PAGE 2', and no yield, tensile or elongation results appear on page 1, so those values are null. Request page 2 to get the mechanical properties. No separate certificate number is printed. The reference numbers on the document are work order number 281699 201, customer part number B1045SC10000, and date 11/19/13. 'Danieli Cast' is printed under the heat number. Grade is SAE 1045 carbon bar, which is not one of the mapped structural grades, so it is coded OTHER. The thickness value is the 1\" round bar diameter. Other test data printed: grain size ASTM E112 fine grain 5-8; microcleanliness ASTM E45 Method A averages A T1.0/H0.1, B T0.9/H0.1, C T0.5/H0.2, D T1.1/H0.5; macrocleanliness ASTM E381 front and middle S1 R1 C1. Melt and manufacture country are not printed; the mill address is in Michigan, USA. The page carries the statement 'We certify that these data are correct and in compliance with specified requirements' and is signed by Wendy J. Craig, Quality Assurance Representative.",
+   "signed_or_certified": true
+  },
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2763,
+   "inference_geo": "global",
+   "input_tokens": 2483,
+   "output_tokens": 1139,
+   "output_tokens_details": {
+    "thinking_tokens": 268
+   },
+   "server_tool_use": null,
+   "service_tier": "batch",
+   "speed": "standard"
+  }
+ },
  "run1:8f176a9c4c23d289": {
   "batch_wall_s": 323,
   "cost_usd": 0.01327,
@@ -1612,6 +2000,77 @@
    "output_tokens": 704,
    "output_tokens_details": {
     "thinking_tokens": 138
+   },
+   "server_tool_use": null,
+   "service_tier": "batch",
+   "speed": "standard"
+  }
+ },
+ "run1:995f88378bc4a011": {
+  "batch_wall_s": 364,
+  "cost_usd": 0.01892,
+  "kind": "extract",
+  "label": "R3",
+  "model": "claude-opus-5-5",
+  "out": {
+   "cert_number": "",
+   "customer_po": "21412-2",
+   "heats": [
+    {
+     "chemistry": {
+      "C": 0.24,
+      "Cb": null,
+      "Cr": 0.245,
+      "Cu": 0.007,
+      "Mn": 1.31,
+      "Mo": 0.002,
+      "N": 0.004,
+      "Ni": 0.006,
+      "P": 0.009,
+      "S": 0.001,
+      "Si": 0.26,
+      "V": 0.001
+     },
+     "chemistry_note": "Chemistry is printed directly in weight percent, so no conversion was made. Also reported but outside this schema: Al .0400, Ca .0010, Ti .0010. Cb is not reported. The values are identical across all six tags for this heat.",
+     "elongation_gauge": "unknown",
+     "elongation_pct": null,
+     "grade_codes": [
+      "OTHER"
+     ],
+     "grades_as_printed": "HRPO F436 GRADE",
+     "heat_number": "362948",
+     "manufacture_country": "USA",
+     "melt_country": "USA",
+     "product": "HRPO coil, .122 MIN X 5.50 X COIL",
+     "tensile_strength": {
+      "unit": "unknown",
+      "value": null
+     },
+     "thickness": 0.122,
+     "thickness_unit": "in",
+     "yield_strength": {
+      "unit": "unknown",
+      "value": null
+     }
+    }
+   ],
+   "is_mtr": true,
+   "mill": "Horizon Steel",
+   "reading_notes": "The document is titled 'Certified Test Report' from Horizon Steel, Shelby Twp., MI, dated 6/24/13. It appears to come from a processor or service center rather than the melting mill, and the melting mill is not named. No certificate number is printed. Reference numbers on the document: B/L 115757, Sales Order 808974, Part No. ZZ5500122 for PT# P1480H00. Six tags (738282-738287, Master Tag 232716) all show heat 362948 with identical chemistry. On tag 738283 the chemistry characters are overprinted and hard to read, but the legible values match the other tags. No yield, tensile or elongation values are reported. Mechanical data given instead: Rockwell 87 and 'Olsn' (likely Olsen cup) 570. The certification statement 'We hereby certify the above is correct as contained in the records of the...' continues onto a page that was not provided, so no signature is visible. The grade is printed as 'HRPO F436 GRADE' and is mapped to OTHER. The document is marked '*Melted & MFG in USA*'.",
+   "signed_or_certified": true
+  },
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2763,
+   "inference_geo": "global",
+   "input_tokens": 3391,
+   "output_tokens": 1186,
+   "output_tokens_details": {
+    "thinking_tokens": 387
    },
    "server_tool_use": null,
    "service_tier": "batch",
@@ -1933,6 +2392,77 @@
    "speed": "standard"
   }
  },
+ "run1:c08c52a08469b995": {
+  "batch_wall_s": 364,
+  "cost_usd": 0.01297,
+  "kind": "extract",
+  "label": "H07",
+  "model": "claude-opus-5-5",
+  "out": {
+   "cert_number": "MTR-340566",
+   "customer_po": "450081354",
+   "heats": [
+    {
+     "chemistry": {
+      "C": 0.17,
+      "Cb": 0.018,
+      "Cr": 0.1,
+      "Cu": 0.28,
+      "Mn": 1.05,
+      "Mo": 0.03,
+      "N": null,
+      "Ni": 0.09,
+      "P": 0.012,
+      "S": 0.058,
+      "Si": 0.22,
+      "V": 0.002
+     },
+     "chemistry_note": "The header says C, Mn, Si, Cu, Ni, Cr and Mo are printed x100, so I divided them by 100 (C 17 = 0.17, Mn 105 = 1.05, Si 22 = 0.22, Cu 28 = 0.28, Ni 9 = 0.09, Cr 10 = 0.10, Mo 3 = 0.03). P, S, V and Cb are printed x1000, so I divided them by 1000 (P 12 = 0.012, S 58 = 0.058, V 2 = 0.002, Cb 18 = 0.018). Nitrogen is not reported.",
+     "elongation_gauge": "2in",
+     "elongation_pct": 30,
+     "grade_codes": [
+      "A36"
+     ],
+     "grades_as_printed": "A36-19",
+     "heat_number": "7G2477",
+     "manufacture_country": "",
+     "melt_country": "USA",
+     "product": "HOT ROLLED PLATE",
+     "tensile_strength": {
+      "unit": "psi",
+      "value": 67500
+     },
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "yield_strength": {
+      "unit": "psi",
+      "value": 46200
+     }
+    }
+   ],
+   "is_mtr": true,
+   "mill": "Calumet Plate Works",
+   "reading_notes": "There is one heat on the cert. The gauge is printed as 0.5000\". The header states that tensile values are in PSI and that elongation is measured in 2 inch. Only the country of melt is printed; no country of manufacture is given. The cert has a certification statement signed by R. Kowalczyk, Quality Assurance Manager. All values were legible. Sulfur is printed as 58 (x1000), which I report as 0.058%.",
+   "signed_or_certified": true
+  },
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2763,
+   "inference_geo": "global",
+   "input_tokens": 1600,
+   "output_tokens": 949,
+   "output_tokens_details": {
+    "thinking_tokens": 258
+   },
+   "server_tool_use": null,
+   "service_tier": "batch",
+   "speed": "standard"
+  }
+ },
  "run1:c1f3e700bcabd87b": {
   "batch_wall_s": 323,
   "cost_usd": 0.00341,
@@ -2052,6 +2582,148 @@
    "output_tokens": 209,
    "output_tokens_details": {
     "thinking_tokens": 0
+   },
+   "server_tool_use": null,
+   "service_tier": "batch",
+   "speed": "standard"
+  }
+ },
+ "run1:d28f75d67c868c4b": {
+  "batch_wall_s": 364,
+  "cost_usd": 0.01705,
+  "kind": "extract",
+  "label": "P13",
+  "model": "claude-opus-5-5",
+  "out": {
+   "cert_number": "MTR-345702",
+   "customer_po": "450081284",
+   "heats": [
+    {
+     "chemistry": {
+      "C": 0.17,
+      "Cb": 0.018,
+      "Cr": 0.1,
+      "Cu": 0.28,
+      "Mn": 1.05,
+      "Mo": 0.03,
+      "N": null,
+      "Ni": 0.09,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "V": 0.002
+     },
+     "chemistry_note": "Chemistry is printed in weight percent with leading decimals (e.g. .17 = 0.17%), so no conversion was needed. N is not reported.",
+     "elongation_gauge": "8in",
+     "elongation_pct": 24.0,
+     "grade_codes": [
+      "A36"
+     ],
+     "grades_as_printed": "ASTM A36/A36M-19",
+     "heat_number": "C11577",
+     "manufacture_country": "USA",
+     "melt_country": "USA",
+     "product": "Plate",
+     "tensile_strength": {
+      "unit": "ksi",
+      "value": 67.5
+     },
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "yield_strength": {
+      "unit": "ksi",
+      "value": 46.2
+     }
+    }
+   ],
+   "is_mtr": true,
+   "mill": "Prairie River Steel, Plate Division",
+   "reading_notes": "The cert prints two elongation values: 24.0% on an 8 in gauge and 30.0% on a 2 in gauge. The 8 in value is reported in the elongation field; the 2 in value is 30.0%. Product type is not printed in the table; 'Plate' is inferred from the mill name 'Plate Division'. The size column is labeled 'Size (in)' with value 0.5. The certification statement is signed by R. Kowalczyk, Quality Assurance Manager. The cert prints 'Melted and manufactured in: USA'.",
+   "signed_or_certified": true
+  },
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 2763
+   },
+   "cache_creation_input_tokens": 2763,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 1600,
+   "output_tokens": 694,
+   "output_tokens_details": {
+    "thinking_tokens": 108
+   },
+   "server_tool_use": null,
+   "service_tier": "batch",
+   "speed": "standard"
+  }
+ },
+ "run1:d8e9aefeb831f764": {
+  "batch_wall_s": 364,
+  "cost_usd": 0.01201,
+  "kind": "extract",
+  "label": "P15",
+  "model": "claude-opus-5-5",
+  "out": {
+   "cert_number": "MTR-390195",
+   "customer_po": "450081298",
+   "heats": [
+    {
+     "chemistry": {
+      "C": 0.17,
+      "Cb": 0.018,
+      "Cr": 0.1,
+      "Cu": 0.28,
+      "Mn": 1.05,
+      "Mo": 0.03,
+      "N": null,
+      "Ni": 0.09,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "V": 0.002
+     },
+     "chemistry_note": "Chemistry is printed in weight percent, so no conversion was needed. Nb is reported as Cb. N is not reported.",
+     "elongation_gauge": "50mm",
+     "elongation_pct": 26,
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572 Gr.50",
+     "heat_number": "V60601",
+     "manufacture_country": "USA",
+     "melt_country": "USA",
+     "product": "",
+     "tensile_strength": {
+      "unit": "MPa",
+      "value": 516
+     },
+     "thickness": 15.9,
+     "thickness_unit": "mm",
+     "yield_strength": {
+      "unit": "MPa",
+      "value": 396
+     }
+    }
+   ],
+   "is_mtr": true,
+   "mill": "Ohio Valley Heavy Plate",
+   "reading_notes": "The cert is titled 'Inspection Certificate EN 10204 3.1 / Mill Test Certificate'. No product form column is printed; the mill name suggests plate, but the document does not state it, so product is left blank. Thickness is printed in the t (mm) column. Yield is printed as ReH. Two elongation values are printed: A50 = 26% on a 50 mm gauge, which is reported in the fields, and A200 = 21% on a 200 mm gauge. The test pieces are marked transverse. The cert carries a certification statement signed by R. Kowalczyk, Quality Assurance Manager. Ship to: Service center, Chicago IL.",
+   "signed_or_certified": true
+  },
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2763,
+   "inference_geo": "global",
+   "input_tokens": 1600,
+   "output_tokens": 853,
+   "output_tokens_details": {
+    "thinking_tokens": 243
    },
    "server_tool_use": null,
    "service_tier": "batch",
@@ -2222,6 +2894,151 @@
    "output_tokens": 868,
    "output_tokens_details": {
     "thinking_tokens": 253
+   },
+   "server_tool_use": null,
+   "service_tier": "batch",
+   "speed": "standard"
+  }
+ },
+ "run1:e8a0407f1ae2cdd4": {
+  "batch_wall_s": 364,
+  "cost_usd": 0.0172,
+  "kind": "extract",
+  "label": "H11",
+  "model": "claude-opus-5-5",
+  "out": {
+   "cert_number": "MTR-614690",
+   "customer_po": "450081382",
+   "heats": [
+    {
+     "chemistry": {
+      "C": 0.17,
+      "Cb": 0.018,
+      "Cr": 0.1,
+      "Cu": 0.28,
+      "Mn": 1.05,
+      "Mo": 0.03,
+      "N": null,
+      "Ni": 0.09,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "V": 0.002
+     },
+     "chemistry_note": "Chemistry printed directly in weight percent (e.g. .17 = 0.17%); no conversion applied. N not reported.",
+     "elongation_gauge": "8in",
+     "elongation_pct": 21.0,
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "heat_number": "B422610",
+     "manufacture_country": "USA",
+     "melt_country": "USA",
+     "product": "Plate",
+     "tensile_strength": {
+      "unit": "ksi",
+      "value": 74.8
+     },
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "yield_strength": {
+      "unit": "ksi",
+      "value": 57.4
+     }
+    },
+    {
+     "chemistry": {
+      "C": 0.17,
+      "Cb": 0.018,
+      "Cr": 0.1,
+      "Cu": 0.28,
+      "Mn": 1.05,
+      "Mo": 0.03,
+      "N": null,
+      "Ni": 0.09,
+      "P": 0.012,
+      "S": 0.006,
+      "Si": 0.22,
+      "V": 0.002
+     },
+     "chemistry_note": "Chemistry printed directly in weight percent; no conversion applied. N not reported.",
+     "elongation_gauge": "8in",
+     "elongation_pct": 21.0,
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "heat_number": "B422611",
+     "manufacture_country": "USA",
+     "melt_country": "USA",
+     "product": "Plate",
+     "tensile_strength": {
+      "unit": "ksi",
+      "value": 74.8
+     },
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "yield_strength": {
+      "unit": "ksi",
+      "value": 57.4
+     }
+    },
+    {
+     "chemistry": {
+      "C": 0.17,
+      "Cb": 0.018,
+      "Cr": 0.1,
+      "Cu": 0.28,
+      "Mn": 1.05,
+      "Mo": 0.03,
+      "N": null,
+      "Ni": 0.09,
+      "P": 0.045,
+      "S": 0.006,
+      "Si": 0.22,
+      "V": 0.002
+     },
+     "chemistry_note": "Chemistry printed directly in weight percent; no conversion applied. N not reported. P printed as .045 for this heat (vs .012 on the other two heats).",
+     "elongation_gauge": "8in",
+     "elongation_pct": 21.0,
+     "grade_codes": [
+      "A572-50"
+     ],
+     "grades_as_printed": "ASTM A572/A572M-21 GR 50",
+     "heat_number": "B422612",
+     "manufacture_country": "USA",
+     "melt_country": "USA",
+     "product": "Plate",
+     "tensile_strength": {
+      "unit": "ksi",
+      "value": 74.8
+     },
+     "thickness": 0.5,
+     "thickness_unit": "in",
+     "yield_strength": {
+      "unit": "ksi",
+      "value": 57.4
+     }
+    }
+   ],
+   "is_mtr": true,
+   "mill": "Prairie River Steel, Plate Division",
+   "reading_notes": "Cert reports two elongation columns for every heat: El% 8in = 21.0 and El% 2in = 26.0; the 8in value is reported in elongation_pct. Product identified as plate from the mill name 'Plate Division'; size column header is 'Size (in)'. Melt and manufacture country taken from the line 'Melted and manufactured in: USA'. Certification statement present and signed by R. Kowalczyk, Quality Assurance Manager. All three heats show identical mechanical and chemistry values except P on heat B422612 (.045 vs .012).",
+   "signed_or_certified": true
+  },
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 2763,
+   "inference_geo": "global",
+   "input_tokens": 1600,
+   "output_tokens": 1372,
+   "output_tokens_details": {
+    "thinking_tokens": 129
    },
    "server_tool_use": null,
    "service_tier": "batch",
